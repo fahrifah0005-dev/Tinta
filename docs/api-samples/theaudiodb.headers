@@ -1,0 +1,15 @@
+HTTP/2 404 
+date: Sat, 26 Dec 2026 21:28:19 GMT
+content-type: application/json; charset=utf-8
+content-length: 23
+server: cloudflare
+x-powered-by: PHP/8.6.0
+access-control-allow-origin: *
+access-control-allow-headers: Origin, X-Requested-With, Content-Type, Accept, X_API_KEY, OPTION, OPTIONS, XMLHttpRequest
+access-control-allow-methods: GET, PUT, POST, DELETE, OPTIONS
+access-control-max-age: 1000
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=q%2BeiPals19lH2xYgWHV5dKFp5qlyKAXaYAGq5wFhiO%2FctoIu6%2F04uhw47Zmw7%2B4LRTjn9kvMrW%2BtvaZmneQ8fyqYJCaiAP4eheqLbEH7lDsI3V0713S%2BjBTbEiVU76o3ycAiJg%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a7032cb0682a76d9-SEA
+

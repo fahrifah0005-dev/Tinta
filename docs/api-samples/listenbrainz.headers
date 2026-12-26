@@ -1,0 +1,20 @@
+HTTP/2 200 
+server: openresty
+date: Sat, 26 Dec 2026 21:28:17 GMT
+content-type: application/json
+content-length: 2121505
+vary: Accept-Encoding
+cache-control: public, max-age=0, s-maxage=600
+access-control-allow-origin: *
+access-control-allow-methods: HEAD, GET, OPTIONS
+access-control-max-age: 21600
+access-control-allow-headers: Authorization, Content-Type
+access-control-expose-headers: X-RateLimit-Remaining,X-RateLimit-Limit,X-RateLimit-Reset,X-RateLimit-Reset-In
+x-ratelimit-remaining: 17
+x-ratelimit-limit: 30
+x-ratelimit-reset: 1798316590
+x-ratelimit-reset-in: 3
+vary: Cookie
+x-mb-gateway: rex
+x-cache-status: STALE
+

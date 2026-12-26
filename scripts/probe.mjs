@@ -1,0 +1,14 @@
+import { launch, sleep } from "./pw.mjs";
+const { browser, page, logs } = await launch({ width: 640, height: 360 });
+page.setDefaultTimeout(90000);
+await page.goto("http://localhost:5173/?level=4");
+const t0 = Date.now();
+await page.waitForFunction(() => window.__ink && window.__ink.controller.getSnapshot().phase === "ready", null, { timeout: 170000 });
+console.log("ready after ms", Date.now() - t0);
+console.log(JSON.stringify(await page.evaluate(() => window.__ink.info())));
+await page.evaluate(() => window.__ink.resetMetrics());
+await sleep(6000);
+console.log("summary", JSON.stringify(await page.evaluate(() => window.__ink.summary())));
+console.log(JSON.stringify(await page.evaluate(() => window.__ink.info())));
+console.log("LOGS", logs.slice(0, 10));
+await browser.close();
