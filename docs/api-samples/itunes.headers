@@ -1,0 +1,35 @@
+HTTP/2 200 
+server: daiquiri/5
+content-type: text/javascript; charset=utf-8
+x-apple-jingle-correlation-key: U4RV3LZELDSFBXXY4OLAIGMWMM
+x-apple-request-uuid: a7235daf-2458-e450-def8-e39604199663
+x-apple-translated-wo-url: /WebObjects/MZStoreServices.woa/ws/wsSearch?term=slipknot+iowa&entity=album&limit=3&urlDesc=
+apple-tk: false
+x-b3-spanid: f3d08f1afebfe0a3
+b3: a7235daf2458e450def8e39604199663-f3d08f1afebfe0a3
+content-disposition: attachment; filename=1.txt
+x-b3-traceid: a7235daf2458e450def8e39604199663
+x-content-type-options: nosniff
+x-webobjects-loadaverage: 0
+x-responding-instance: MZStoreServices:6002247:::
+apple-seq: 0.0
+access-control-allow-origin: *
+apple-originating-system: MZStoreServices
+strict-transport-security: max-age=31536000; includeSubDomains
+x-apple-orig-url: https://mzstoreservices-st.itunes.apple.com/search?term=slipknot+iowa&entity=album&limit=3
+x-apple-application-site: ST11
+apple-timing-app: 45 ms
+x-apple-application-instance: 6002247
+x-daiquiri-instance: daiquiri:47317006:st44p00it-hyhk16114701:7987:26HOTFIX54:daiquiri-amp-store-shared-int-001-st
+x-daiquiri-debug-worker-pid: 58209
+x-daiquiri-instance: daiquiri:42282004:st53p00it-qujn12050502:7987:26HOTFIX54:daiquiri-amp-store-l7shared-ext-001-st
+x-daiquiri-debug-worker-pid: 78780
+vary: origin
+cache-control: max-age=86400
+date: Sat, 26 Dec 2026 21:28:14 GMT
+content-length: 42
+x-cache: TCP_MISS from a23-52-12-75.deploy.akamaitechnologies.com (AkamaiGHost/22.7.2.2-394fcedaff0e361a93cfa3245baa0ff2) (-)
+x-true-cache-key: /L/itunes.apple.com/search vcd=2897 ci2=entity=album&limit=3&term=slipknot+iowa///
+x-cache-remote: TCP_MISS from a23-36-241-239.deploy.akamaitechnologies.com (AkamaiGHost/22.7.2.2-394fcedaff0e361a93cfa3245baa0ff2) (-)
+x-apple-partner: origin.0
+
