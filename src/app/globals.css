@@ -5,9 +5,9 @@
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
-  src: url("./inter-latin.woff2") format("woff2-variations");
+  src: url("https://jsdelivr.net") format("woff2-variations");
 }
-
+  
 @property --p { syntax: "<number>"; inherits: false; initial-value: 0; }
 
 :root {
