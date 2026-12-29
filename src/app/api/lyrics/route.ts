@@ -1,3 +1,4 @@
+import { log } from "@/server/log";
 import { eq } from "drizzle-orm";
 import { db } from "@/db";
 import { lyricsCache } from "@/db/schema";
@@ -26,7 +27,7 @@ export async function GET(req: Request) {
         if (Date.now() - row.createdAt.getTime() < ttl) return Response.json({ candidates, failed: [] });
       }
     } catch (e) {
-      console.warn("lyrics cache read failed", e);
+      log.warn("lyrics cache read failed", e);
     }
   }
 
@@ -39,7 +40,7 @@ export async function GET(req: Request) {
         .values({ videoId: key, data: result.candidates })
         .onConflictDoUpdate({ target: lyricsCache.videoId, set: { data: result.candidates, createdAt: new Date() } });
     } catch (e) {
-      console.warn("lyrics cache write failed", e);
+      log.warn("lyrics cache write failed", e);
     }
   }
   return Response.json(result);

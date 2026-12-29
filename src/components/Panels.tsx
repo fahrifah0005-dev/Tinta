@@ -5,19 +5,15 @@ import { coverProxy } from "@/client/controller";
 import type { AppState, Controller, UiSettings } from "@/client/controller";
 import { hexToLch, hueDelta, lchToHex } from "@/engine/color/oklab";
 import type { Harmony, Style, ThemeMode } from "@/engine/color/palette";
+import { t } from "@/i18n/id";
 import { CloseIcon } from "./icons";
+import { Sheet } from "./ui/Sheet";
 
 function Drawer({ title, onClose, children }: { title: string; onClose: () => void; children: ReactNode }) {
   return (
-    <aside className="panel" aria-label={title}>
-      <header>
-        <h2>{title}</h2>
-        <button className="icon-btn" onClick={onClose} aria-label="Tutup (Esc)">
-          <CloseIcon />
-        </button>
-      </header>
+    <Sheet title={title} onClose={onClose}>
       {children}
-    </aside>
+    </Sheet>
   );
 }
 
@@ -61,7 +57,7 @@ export function SettingsPanel({ controller, state, onClose }: { controller: Cont
   const s = state.settings;
   const set = (p: Partial<UiSettings>) => controller.updateSettings(p);
   return (
-    <Drawer title="Pengaturan" onClose={onClose}>
+    <Drawer title={t.settings.title} onClose={onClose}>
       <div className="tabs">
         {([["look", "Gerak & tampilan"], ["audio", "Reaksi audio"], ["color", "Warna"]] as const).map(([id, label]) => (
           <button key={id} className="tab" role="tab" aria-selected={tab === id} onClick={() => setTab(id)}>
@@ -86,6 +82,9 @@ export function SettingsPanel({ controller, state, onClose }: { controller: Cont
 
       {tab === "audio" && (
         <>
+          <p className="muted" role="status">
+            {state.analysis === "loading" ? t.settings.tempoLoading : state.analysis ? t.settings.tempo(Math.round(state.analysis.bpm)) : t.settings.tempoNone}
+          </p>
           <Seg label="Reaktif audio" value={s.reactive} options={ON_OFF} onChange={(v) => set({ reactive: v })} />
           <Slider label="Sensitivitas" value={s.sensitivity} min={0.3} max={2} step={0.05} onChange={(v) => set({ sensitivity: v })} />
           <Slider label="Kick (mekar besar)" value={s.kick} min={0} max={2} step={0.05} onChange={(v) => set({ kick: v })} />
@@ -130,23 +129,23 @@ export function SettingsPanel({ controller, state, onClose }: { controller: Cont
 
 export function QueuePanel({ controller, state, onClose }: { controller: Controller; state: AppState; onClose: () => void }) {
   return (
-    <Drawer title="Antrean" onClose={onClose}>
-      {!state.queue.length && <p className="empty-note">Antrean kosong.</p>}
+    <Drawer title={t.settings.queueTitle} onClose={onClose}>
+      {!state.queue.length && <p className="empty-note">{t.settings.queueEmpty}</p>}
       <div className="rows single">
-        {state.queue.map((t, i) => (
-          <div className={`row${i === state.index ? " current" : ""}`} key={`${t.id}-${i}`}>
+        {state.queue.map((q, i) => (
+          <div className={`row${i === state.index ? " current" : ""}`} key={`${q.id}-${i}`}>
             <button className="row-main" onClick={() => controller.jump(i)}>
               <div className="thumb">
                 {/* eslint-disable-next-line @next/next/no-img-element -- proxied remote artwork */}
-                {t.cover && <img src={coverProxy(t.cover.replace(/=w\d+-h\d+/, "=w120-h120"))} alt="" loading="lazy" />}
+                {q.cover && <img src={coverProxy(q.cover.replace(/=w\d+-h\d+/, "=w120-h120"))} alt="" loading="lazy" />}
               </div>
               <span className="row-text">
-                <b>{t.title}</b>
-                <small>{t.artist}</small>
+                <b>{q.title}</b>
+                <small>{q.artist}</small>
               </span>
             </button>
             {i !== state.index && (
-              <button className="icon-btn small" aria-label={`Hapus ${t.title} dari antrean`} onClick={() => controller.removeFromQueue(i)}>
+              <button className="icon-btn" aria-label={`Hapus ${q.title} dari antrean`} onClick={() => controller.removeFromQueue(i)}>
                 <CloseIcon />
               </button>
             )}

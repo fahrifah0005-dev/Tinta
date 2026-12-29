@@ -1,0 +1,3902 @@
+{
+ "at": "2026-12-29T01:03:17.174Z",
+ "songs": 118,
+ "results": [
+  {
+   "title": "Blinding Lights",
+   "artist": "The Weeknd",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 98
+   },
+   "better": {
+    "tier": "word",
+    "ms": 130
+   },
+   "lrcred": {
+    "raw": 11,
+    "tier": null,
+    "wrong": true,
+    "ms": 285
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 464
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 614
+   }
+  },
+  {
+   "title": "Bohemian Rhapsody",
+   "artist": "Queen",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 337
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 525
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "labelled": "word",
+    "ai": false,
+    "ms": 656
+   },
+   "lrclib": {
+    "tier": "line",
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 436
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "ms": 767
+   }
+  },
+  {
+   "title": "Someone Like You",
+   "artist": "Adele",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 264
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 463
+   },
+   "lrcred": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 469
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 405
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 860
+   }
+  },
+  {
+   "title": "Shape of You",
+   "artist": "Ed Sheeran",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "Apple",
+    "ms": 155
+   },
+   "better": {
+    "tier": "word",
+    "ms": 157
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "labelled": "word",
+    "ai": true,
+    "ms": 350
+   },
+   "lrclib": {
+    "tier": "word",
+    "title": "Shape of You [Shape of You, 2017]",
+    "artist": "Ed Sheeran",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 535
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "ms": 893
+   }
+  },
+  {
+   "title": "Smells Like Teen Spirit",
+   "artist": "Nirvana",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "Deezer",
+    "ms": 28
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 208
+   },
+   "lrclib": {
+    "tier": "word",
+    "title": "Smells like Teen Spirit",
+    "artist": "Nirvana - Nirvana",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 385
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "ms": 417
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "labelled": "word",
+    "ai": false,
+    "ms": 456
+   }
+  },
+  {
+   "title": "Hotel California",
+   "artist": "Eagles",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 20
+   },
+   "lrcred": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 218
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 270
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 375
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 368
+   }
+  },
+  {
+   "title": "Imagine",
+   "artist": "John Lennon",
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 231
+   },
+   "better": {
+    "tier": "line",
+    "ms": 216
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 238
+   },
+   "lrcred": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 363
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 394
+   }
+  },
+  {
+   "title": "Billie Jean",
+   "artist": "Michael Jackson",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 19
+   },
+   "lrcred": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 188
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 266
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 338
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 640
+   }
+  },
+  {
+   "title": "Bad Guy",
+   "artist": "Billie Eilish",
+   "lrcred": {
+    "raw": 11,
+    "tier": null,
+    "wrong": true,
+    "ms": 219
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 261
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 361
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 372
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 378
+   }
+  },
+  {
+   "title": "drivers license",
+   "artist": "Olivia Rodrigo",
+   "better": {
+    "tier": "word",
+    "ms": 37
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 41
+   },
+   "lrcred": {
+    "raw": 6,
+    "tier": null,
+    "wrong": true,
+    "ms": 225
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 309
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 406
+   }
+  },
+  {
+   "title": "Rolling in the Deep",
+   "artist": "Adele",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "Apple",
+    "ms": 188
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 213
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Rolling In the Deep",
+    "artist": "Adele",
+    "labelled": "word",
+    "ai": false,
+    "ms": 290
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Rolling in the Deep",
+    "artist": "Adele",
+    "ms": 405
+   },
+   "lrclib": {
+    "tier": "word",
+    "title": "Rolling in the Deep",
+    "artist": "Adele, Adele",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 733
+   }
+  },
+  {
+   "title": "As It Was",
+   "artist": "Harry Styles",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 18
+   },
+   "better": {
+    "tier": "word",
+    "ms": 37
+   },
+   "lrcred": {
+    "raw": 4,
+    "tier": null,
+    "wrong": true,
+    "ms": 184
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 300
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 382
+   }
+  },
+  {
+   "title": "Uptown Funk",
+   "artist": "Mark Ronson",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 181
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Uptown Funk (feat. Bruno Mars)",
+    "artist": "Mark Ronson",
+    "labelled": "word",
+    "ai": false,
+    "ms": 254
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 257
+   },
+   "lrclib": {
+    "tier": "line",
+    "title": "Uptown Funk",
+    "artist": "Mark Ronson",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 404
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Uptown Funk",
+    "artist": "Mark Ronson",
+    "ms": 897
+   }
+  },
+  {
+   "title": "Flowers",
+   "artist": "Miley Cyrus",
+   "lrcred": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 192
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 247
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 281
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 339
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 380
+   }
+  },
+  {
+   "title": "Anti-Hero",
+   "artist": "Taylor Swift",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 197
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 234
+   },
+   "lrcred": {
+    "raw": 18,
+    "tier": null,
+    "wrong": true,
+    "ms": 238
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 366
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 433
+   }
+  },
+  {
+   "title": "Stay",
+   "artist": "The Kid LAROI",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "Deezer",
+    "ms": 191
+   },
+   "better": {
+    "tier": "word",
+    "ms": 193
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 199
+   },
+   "lrcred": {
+    "raw": 14,
+    "tier": null,
+    "wrong": true,
+    "ms": 217
+   },
+   "kugou": {
+    "raw": 2,
+    "tier": null,
+    "wrong": true,
+    "ms": 458
+   }
+  },
+  {
+   "title": "Peaches",
+   "artist": "Justin Bieber",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 221
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 253
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Peaches (feat. Daniel Caesar & GIVĒON)",
+    "artist": "Justin Bieber",
+    "labelled": "word",
+    "ai": false,
+    "ms": 266
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 306
+   },
+   "lrclib": {
+    "tier": "word",
+    "title": "Peaches",
+    "artist": "Justin Bieber",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 384
+   }
+  },
+  {
+   "title": "Save Your Tears",
+   "artist": "The Weeknd",
+   "lrcred": {
+    "raw": 7,
+    "tier": null,
+    "wrong": true,
+    "ms": 175
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 176
+   },
+   "better": {
+    "tier": "word",
+    "ms": 209
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 345
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 378
+   }
+  },
+  {
+   "title": "Levitating",
+   "artist": "Dua Lipa",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 43
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 232
+   },
+   "lrcred": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 234
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 380
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 741
+   }
+  },
+  {
+   "title": "Believer",
+   "artist": "Imagine Dragons",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 19
+   },
+   "lrcred": {
+    "raw": 12,
+    "tier": null,
+    "wrong": true,
+    "ms": 205
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 241
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 301
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 436
+   }
+  },
+  {
+   "title": "Thunder",
+   "artist": "Imagine Dragons",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 176
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 209
+   },
+   "lrcred": {
+    "raw": 8,
+    "tier": null,
+    "wrong": true,
+    "ms": 213
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 356
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 366
+   }
+  },
+  {
+   "title": "Viva La Vida",
+   "artist": "Coldplay",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 22
+   },
+   "better": {
+    "tier": "word",
+    "ms": 37
+   },
+   "lrcred": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 298
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 324
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 393
+   }
+  },
+  {
+   "title": "Yellow",
+   "artist": "Coldplay",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 18
+   },
+   "better": {
+    "tier": "word",
+    "ms": 24
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 194
+   },
+   "lrcred": {
+    "raw": 15,
+    "tier": null,
+    "wrong": true,
+    "ms": 235
+   },
+   "kugou": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 344
+   }
+  },
+  {
+   "title": "Counting Stars",
+   "artist": "OneRepublic",
+   "lrcred": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 202
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 203
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 260
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 394
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 636
+   }
+  },
+  {
+   "title": "Fix You",
+   "artist": "Coldplay",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 170
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 191
+   },
+   "better": {
+    "tier": "word",
+    "ms": 255
+   },
+   "lrcred": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 264
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 360
+   }
+  },
+  {
+   "title": "Numb",
+   "artist": "Linkin Park",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 25
+   },
+   "better": {
+    "tier": "word",
+    "ms": 26
+   },
+   "lrcred": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 180
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 348
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 383
+   }
+  },
+  {
+   "title": "In the End",
+   "artist": "Linkin Park",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 18
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 384
+   },
+   "lrcred": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 256
+   },
+   "better": {
+    "tier": "word",
+    "ms": 256
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 321
+   }
+  },
+  {
+   "title": "Lose Yourself",
+   "artist": "Eminem",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 22
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 191
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 382
+   },
+   "lrcred": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 216
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 379
+   }
+  },
+  {
+   "title": "Stan",
+   "artist": "Eminem",
+   "lrcred": {
+    "raw": 8,
+    "tier": null,
+    "wrong": true,
+    "ms": 177
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 181
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 533
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 242
+   },
+   "kugou": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 429
+   }
+  },
+  {
+   "title": "Hotline Bling",
+   "artist": "Drake",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 30
+   },
+   "lrcred": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 192
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 561
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 210
+   },
+   "kugou": {
+    "raw": 9,
+    "tier": null,
+    "wrong": true,
+    "ms": 318
+   }
+  },
+  {
+   "title": "God's Plan",
+   "artist": "Drake",
+   "lrcred": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 190
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 192
+   },
+   "better": {
+    "tier": "word",
+    "ms": 196
+   },
+   "lrclib": {
+    "tier": "word",
+    "title": "God's Plan",
+    "artist": "Drake",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 377
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "God's Plan",
+    "artist": "Drake",
+    "ms": 425
+   }
+  },
+  {
+   "title": "Old Town Road",
+   "artist": "Lil Nas X",
+   "lrcred": {
+    "raw": 4,
+    "tier": null,
+    "wrong": true,
+    "ms": 185
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 186
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 193
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 238
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 378
+   }
+  },
+  {
+   "title": "Happier Than Ever",
+   "artist": "Billie Eilish",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "Apple",
+    "ms": 179
+   },
+   "lrclib": {
+    "tier": "word",
+    "title": "Happier Than Ever",
+    "artist": "Billie Eilish",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 382
+   },
+   "better": {
+    "tier": "word",
+    "ms": 245
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Happier Than Ever",
+    "artist": "Billie Eilish",
+    "labelled": "word",
+    "ai": false,
+    "ms": 280
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 306
+   }
+  },
+  {
+   "title": "Sicko Mode",
+   "artist": "Travis Scott",
+   "lrcred": {
+    "raw": 18,
+    "tier": null,
+    "wrong": true,
+    "ms": 232
+   },
+   "better": {
+    "tier": "word",
+    "ms": 244
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 295
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 436
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 737
+   }
+  },
+  {
+   "title": "Butter",
+   "artist": "BTS",
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 551
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 213
+   },
+   "lrcred": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 236
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 238
+   },
+   "kugou": {
+    "raw": 12,
+    "tier": null,
+    "wrong": true,
+    "ms": 358
+   }
+  },
+  {
+   "title": "Dynamite",
+   "artist": "BTS",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 21
+   },
+   "better": {
+    "tier": "word",
+    "ms": 26
+   },
+   "lrcred": {
+    "raw": 16,
+    "tier": null,
+    "wrong": true,
+    "ms": 255
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 325
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 535
+   }
+  },
+  {
+   "title": "Fake Love",
+   "artist": "BTS",
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 380
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 201
+   },
+   "lrcred": {
+    "raw": 8,
+    "tier": null,
+    "wrong": true,
+    "ms": 224
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 240
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 296
+   }
+  },
+  {
+   "title": "Boy With Luv",
+   "artist": "BTS",
+   "lrcred": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 190
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 384
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 202
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 243
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 351
+   }
+  },
+  {
+   "title": "DDU-DU DDU-DU",
+   "artist": "BLACKPINK",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 194
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 381
+   },
+   "lrcred": {
+    "raw": 14,
+    "tier": null,
+    "wrong": true,
+    "ms": 249
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 252
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 298
+   }
+  },
+  {
+   "title": "Kill This Love",
+   "artist": "BLACKPINK",
+   "plus": {
+    "tier": "line",
+    "wrong": false,
+    "source": "Deezer",
+    "ms": 194
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 567
+   },
+   "better": {
+    "tier": "word",
+    "ms": 225
+   },
+   "lrcred": {
+    "raw": 14,
+    "tier": null,
+    "wrong": true,
+    "ms": 227
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 343
+   }
+  },
+  {
+   "title": "How You Like That",
+   "artist": "BLACKPINK",
+   "plus": {
+    "tier": "line",
+    "wrong": false,
+    "source": "Deezer",
+    "ms": 18
+   },
+   "better": {
+    "tier": "word",
+    "ms": 53
+   },
+   "lrcred": {
+    "raw": 6,
+    "tier": null,
+    "wrong": true,
+    "ms": 182
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 342
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 380
+   }
+  },
+  {
+   "title": "Ditto",
+   "artist": "NewJeans",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 26
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 200
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 431
+   },
+   "lrcred": {
+    "raw": 6,
+    "tier": null,
+    "wrong": true,
+    "ms": 210
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 378
+   }
+  },
+  {
+   "title": "Attention",
+   "artist": "NewJeans",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 173
+   },
+   "lrcred": {
+    "raw": 5,
+    "tier": null,
+    "wrong": true,
+    "ms": 188
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 432
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 216
+   },
+   "kugou": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 347
+   }
+  },
+  {
+   "title": "Love Dive",
+   "artist": "IVE",
+   "lrcred": {
+    "raw": 4,
+    "tier": null,
+    "wrong": true,
+    "ms": 180
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 433
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 243
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 247
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 377
+   }
+  },
+  {
+   "title": "Hype Boy",
+   "artist": "NewJeans",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "Apple",
+    "ms": 175
+   },
+   "lrclib": {
+    "tier": "word",
+    "title": "Hype Boy Hype Boy",
+    "artist": "NewJeans",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 366
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Hype Boy",
+    "artist": "NewJeans",
+    "labelled": "word",
+    "ai": false,
+    "ms": 212
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 240
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Hype Boy",
+    "artist": "NewJeans",
+    "ms": 722
+   }
+  },
+  {
+   "title": "Eleven",
+   "artist": "IVE",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 178
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 446
+   },
+   "lrcred": {
+    "raw": 16,
+    "tier": null,
+    "wrong": true,
+    "ms": 230
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 233
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 376
+   }
+  },
+  {
+   "title": "Super Shy",
+   "artist": "NewJeans",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "Apple",
+    "ms": 189
+   },
+   "lrclib": {
+    "tier": "word",
+    "title": "Super Shy",
+    "artist": "NewJeans",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 378
+   },
+   "better": {
+    "tier": "word",
+    "ms": 222
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Super Shy",
+    "artist": "NewJeans",
+    "labelled": "word",
+    "ai": false,
+    "ms": 222
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Super Shy",
+    "artist": "NewJeans",
+    "ms": 734
+   }
+  },
+  {
+   "title": "Next Level",
+   "artist": "aespa",
+   "lrcred": {
+    "raw": 4,
+    "tier": null,
+    "wrong": true,
+    "ms": 178
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 185
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 557
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 257
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 370
+   }
+  },
+  {
+   "title": "Sorry Sorry",
+   "artist": "Super Junior",
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 380
+   },
+   "lrcred": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 234
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 241
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 264
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 322
+   }
+  },
+  {
+   "title": "Spicy",
+   "artist": "aespa",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "Apple",
+    "ms": 182
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Spicy",
+    "artist": "aespa",
+    "labelled": "word",
+    "ai": false,
+    "ms": 219
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 238
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Spicy",
+    "artist": "aespa",
+    "ms": 376
+   },
+   "lrclib": {
+    "tier": "word",
+    "title": "Spicy",
+    "artist": "aespa",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 579
+   }
+  },
+  {
+   "title": "Gee",
+   "artist": "Girls' Generation",
+   "lrcred": {
+    "raw": 3,
+    "tier": null,
+    "wrong": true,
+    "ms": 186
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 382
+   },
+   "plus": {
+    "tier": "line",
+    "wrong": false,
+    "source": "Deezer",
+    "ms": 207
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 278
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 439
+   }
+  },
+  {
+   "title": "Seven",
+   "artist": "Jung Kook",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 22
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 572
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 232
+   },
+   "lrcred": {
+    "raw": 15,
+    "tier": null,
+    "wrong": true,
+    "ms": 245
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 348
+   }
+  },
+  {
+   "title": "Gangnam Style",
+   "artist": "PSY",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 173
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 381
+   },
+   "better": {
+    "tier": "word",
+    "ms": 209
+   },
+   "lrcred": {
+    "raw": 13,
+    "tier": null,
+    "wrong": true,
+    "ms": 234
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 838
+   }
+  },
+  {
+   "title": "Tak Ingin Usai",
+   "artist": "Keisya Levronka",
+   "lrcred": {
+    "raw": 2,
+    "tier": null,
+    "wrong": true,
+    "ms": 171
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 381
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 221
+   },
+   "better": {
+    "tier": "word",
+    "ms": 267
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 448
+   }
+  },
+  {
+   "title": "Cupid",
+   "artist": "FIFTY FIFTY",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 187
+   },
+   "better": {
+    "tier": "word",
+    "ms": 265
+   },
+   "lrclib": {
+    "tier": "word",
+    "title": "Cupid",
+    "artist": "Fifty Fifty",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 435
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Cupid",
+    "artist": "FIFTY FIFTY",
+    "labelled": "word",
+    "ai": false,
+    "ms": 409
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Cupid",
+    "artist": "FIFTY FIFTY",
+    "ms": 672
+   }
+  },
+  {
+   "title": "Hati-Hati di Jalan",
+   "artist": "Tulus",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "lrc.red",
+    "ms": 187
+   },
+   "lrcred": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 195
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 192
+   },
+   "better": {
+    "tier": "word",
+    "ms": 243
+   },
+   "kugou": {
+    "raw": 4,
+    "tier": null,
+    "wrong": true,
+    "ms": 360
+   }
+  },
+  {
+   "title": "Monokrom",
+   "artist": "Tulus",
+   "lrcred": {
+    "raw": 6,
+    "tier": null,
+    "wrong": true,
+    "ms": 180
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 193
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 375
+   },
+   "better": {
+    "tier": "word",
+    "ms": 216
+   },
+   "kugou": {
+    "raw": 9,
+    "tier": null,
+    "wrong": true,
+    "ms": 371
+   }
+  },
+  {
+   "title": "Sempurna",
+   "artist": "Andra and The Backbone",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "Apple",
+    "ms": 189
+   },
+   "lrclib": {
+    "tier": "line",
+    "title": "Sempurna",
+    "artist": "Andra And The Backbone",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 224
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Sempurna",
+    "artist": "Andra And The Backbone",
+    "labelled": "word",
+    "ai": false,
+    "ms": 211
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 233
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 408
+   }
+  },
+  {
+   "title": "Pamit",
+   "artist": "Tulus",
+   "lrclib": {
+    "tier": "word",
+    "title": "Pamit",
+    "artist": "Tulus",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 472
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "Apple",
+    "ms": 200
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Pamit",
+    "artist": "Tulus",
+    "labelled": "word",
+    "ai": false,
+    "ms": 212
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 236
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Pamit",
+    "artist": "Tulus",
+    "ms": 708
+   }
+  },
+  {
+   "title": "Mungkin Nanti",
+   "artist": "Peterpan",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 187
+   },
+   "lrcred": {
+    "raw": 1,
+    "tier": null,
+    "wrong": true,
+    "ms": 193
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 190
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 238
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 368
+   }
+  },
+  {
+   "title": "Bintang di Surga",
+   "artist": "Peterpan",
+   "lrcred": {
+    "raw": 5,
+    "tier": null,
+    "wrong": true,
+    "ms": 176
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 203
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 202
+   },
+   "plus": {
+    "tier": "line",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 208
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 374
+   }
+  },
+  {
+   "title": "Separuh Aku",
+   "artist": "NOAH",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "Apple",
+    "ms": 181
+   },
+   "lrclib": {
+    "tier": "word",
+    "title": "Separuh Aku",
+    "artist": "Noah",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 196
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Separuh Aku",
+    "artist": "Noah",
+    "labelled": "word",
+    "ai": false,
+    "ms": 211
+   },
+   "better": {
+    "tier": "word",
+    "ms": 255
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Separuh Aku",
+    "artist": "NOAH",
+    "ms": 797
+   }
+  },
+  {
+   "title": "Hampa",
+   "artist": "Ari Lasso",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "Apple",
+    "ms": 21
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Hampa",
+    "artist": "Ari Lasso",
+    "labelled": "word",
+    "ai": false,
+    "ms": 193
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 239
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 335
+   },
+   "lrclib": {
+    "tier": "word",
+    "title": "Hampa",
+    "artist": "Ari Lasso",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 363
+   }
+  },
+  {
+   "title": "Satu Rindu",
+   "artist": "Tulus",
+   "lrcred": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 186
+   },
+   "lrclib": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 436
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 209
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 469
+   },
+   "plus": {
+    "tier": null,
+    "ms": 1629
+   }
+  },
+  {
+   "title": "Dia",
+   "artist": "Anji",
+   "plus": {
+    "tier": "line",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 178
+   },
+   "lrclib": {
+    "raw": 14,
+    "tier": null,
+    "wrong": true,
+    "ms": 241
+   },
+   "lrcred": {
+    "raw": 3,
+    "tier": null,
+    "wrong": true,
+    "ms": 199
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 232
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 313
+   }
+  },
+  {
+   "title": "Bukan Cinta Biasa",
+   "artist": "Afgan",
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 192
+   },
+   "lrcred": {
+    "raw": 2,
+    "tier": null,
+    "wrong": true,
+    "ms": 197
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 241
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 248
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 314
+   }
+  },
+  {
+   "title": "Dan",
+   "artist": "Sheila On 7",
+   "lrcred": {
+    "raw": 5,
+    "tier": null,
+    "wrong": true,
+    "ms": 183
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 186
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 432
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 238
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 387
+   }
+  },
+  {
+   "title": "Kisah Klasik Untuk Masa Depan",
+   "artist": "Sheila On 7",
+   "lrclib": {
+    "tier": "line",
+    "title": "Bila Kau Tak Disampingku",
+    "artist": "Sheila On 7",
+    "candidates": 4,
+    "enhancedLrcTag": false,
+    "ms": 585
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 272
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 293
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Sephia",
+    "artist": "Sheila On 7",
+    "labelled": "word",
+    "ai": false,
+    "ms": 313
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "lrc.red",
+    "ms": 373
+   }
+  },
+  {
+   "title": "Sephia",
+   "artist": "Sheila On 7",
+   "lrclib": {
+    "tier": "line",
+    "title": "Sephia",
+    "artist": "Sheila On 7",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 200
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "Apple",
+    "ms": 202
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 244
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Sephia",
+    "artist": "Sheila On 7",
+    "labelled": "word",
+    "ai": false,
+    "ms": 378
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Sephia",
+    "artist": "Sheila On 7",
+    "ms": 771
+   }
+  },
+  {
+   "title": "Kangen",
+   "artist": "Dewa 19",
+   "lrcred": {
+    "raw": 5,
+    "tier": null,
+    "wrong": true,
+    "ms": 195
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 198
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 245
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 362
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 403
+   }
+  },
+  {
+   "title": "Pupus",
+   "artist": "Dewa 19",
+   "better": {
+    "error": "HTTP 401",
+    "ms": 184
+   },
+   "lrclib": {
+    "tier": "word",
+    "title": "Pupus",
+    "artist": "Dewa 19",
+    "candidates": 18,
+    "enhancedLrcTag": false,
+    "ms": 209
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "Apple",
+    "ms": 298
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Pupus",
+    "artist": "Dewa 19",
+    "labelled": "word",
+    "ai": false,
+    "ms": 402
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Pupus",
+    "artist": "Dewa 19",
+    "ms": 724
+   }
+  },
+  {
+   "title": "Laskar Pelangi",
+   "artist": "Nidji",
+   "better": {
+    "tier": "word",
+    "ms": 20
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 29
+   },
+   "lrclib": {
+    "tier": "line",
+    "title": "Laskar Pelangi",
+    "artist": "NIDJI",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 194
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Laskar Pelangi",
+    "artist": "Nidji",
+    "labelled": "word",
+    "ai": false,
+    "ms": 366
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Laskar Pelangi",
+    "artist": "Nidji",
+    "ms": 375
+   }
+  },
+  {
+   "title": "Risalah Hati",
+   "artist": "Dewa 19",
+   "lrcred": {
+    "raw": 3,
+    "tier": null,
+    "wrong": true,
+    "ms": 175
+   },
+   "lrclib": {
+    "raw": 19,
+    "tier": null,
+    "wrong": true,
+    "ms": 468
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 239
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 351
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 523
+   }
+  },
+  {
+   "title": "Terukir Indah",
+   "artist": "Afgan",
+   "lrcred": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 169
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 200
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 385
+   },
+   "lrclib": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 415
+   },
+   "plus": {
+    "tier": null,
+    "ms": 1418
+   }
+  },
+  {
+   "title": "Tutur Batin",
+   "artist": "Yura Yunita",
+   "better": {
+    "tier": "word",
+    "ms": 200
+   },
+   "lrclib": {
+    "raw": 17,
+    "tier": null,
+    "wrong": true,
+    "ms": 376
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "lrc.red",
+    "ms": 211
+   },
+   "lrcred": {
+    "raw": 11,
+    "tier": null,
+    "wrong": true,
+    "ms": 219
+   },
+   "kugou": {
+    "raw": 5,
+    "tier": null,
+    "wrong": true,
+    "ms": 320
+   }
+  },
+  {
+   "title": "Kemarin",
+   "artist": "Seventeen",
+   "better": {
+    "error": "HTTP 401",
+    "ms": 196
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 198
+   },
+   "lrcred": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 228
+   },
+   "kugou": {
+    "raw": 1,
+    "tier": null,
+    "wrong": true,
+    "ms": 384
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 475
+   }
+  },
+  {
+   "title": "Lathi",
+   "artist": "Weird Genius",
+   "lrcred": {
+    "raw": 4,
+    "tier": null,
+    "wrong": true,
+    "ms": 206
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 433
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 243
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 346
+   },
+   "plus": {
+    "tier": "line",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 663
+   }
+  },
+  {
+   "title": "Lagi Syantik",
+   "artist": "Siti Badriah",
+   "lrclib": {
+    "raw": 8,
+    "tier": null,
+    "wrong": true,
+    "ms": 195
+   },
+   "lrcred": {
+    "raw": 2,
+    "tier": null,
+    "wrong": true,
+    "ms": 197
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 223
+   },
+   "plus": {
+    "tier": "line",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 326
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 329
+   }
+  },
+  {
+   "title": "Kopi Dangdut",
+   "artist": "Fahmi Shahab",
+   "lrclib": {
+    "tier": "line",
+    "title": "Kopi Dangdut",
+    "artist": "Fahmi Shahab",
+    "candidates": 6,
+    "enhancedLrcTag": false,
+    "ms": 205
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 271
+   },
+   "plus": {
+    "tier": "line",
+    "wrong": false,
+    "source": "Apple",
+    "ms": 325
+   },
+   "lrcred": {
+    "tier": "line",
+    "title": "Kopi Dangdut",
+    "artist": "Fahmi Shahab",
+    "labelled": "line",
+    "ai": false,
+    "ms": 355
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Kopi Dangdut",
+    "artist": "Fahmi Shahab",
+    "ms": 809
+   }
+  },
+  {
+   "title": "Mimpi",
+   "artist": "Anggun",
+   "lrclib": {
+    "tier": "word",
+    "title": "Mimpi",
+    "artist": "Anggun",
+    "candidates": 17,
+    "enhancedLrcTag": false,
+    "ms": 200
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 212
+   },
+   "lrcred": {
+    "tier": "line",
+    "title": "Mimpi",
+    "artist": "Anggun",
+    "labelled": "line",
+    "ai": false,
+    "ms": 328
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Mimpi",
+    "artist": "Anggun",
+    "ms": 692
+   },
+   "plus": {
+    "tier": "line",
+    "wrong": false,
+    "source": "Apple",
+    "ms": 698
+   }
+  },
+  {
+   "title": "Berpisah Itu Mudah",
+   "artist": "Yura Yunita",
+   "lrcred": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 189
+   },
+   "lrclib": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 415
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 444
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 499
+   },
+   "plus": {
+    "tier": "line",
+    "wrong": false,
+    "source": "lrc.red",
+    "ms": 2115
+   }
+  },
+  {
+   "title": "Rumah ke Rumah",
+   "artist": "Hindia",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 195
+   },
+   "better": {
+    "tier": "word",
+    "ms": 205
+   },
+   "lrcred": {
+    "raw": 1,
+    "tier": null,
+    "wrong": true,
+    "ms": 229
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 333
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 376
+   }
+  },
+  {
+   "title": "Aku Milikmu Malam Ini",
+   "artist": "Rossa",
+   "lrcred": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 191
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 248
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 299
+   },
+   "lrclib": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 398
+   },
+   "plus": {
+    "tier": null,
+    "ms": 1606
+   }
+  },
+  {
+   "title": "Evaluasi",
+   "artist": "Hindia",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 189
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 196
+   },
+   "lrcred": {
+    "raw": 2,
+    "tier": null,
+    "wrong": true,
+    "ms": 199
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 236
+   },
+   "kugou": {
+    "raw": 6,
+    "tier": null,
+    "wrong": true,
+    "ms": 331
+   }
+  },
+  {
+   "title": "Nina",
+   "artist": "Feast",
+   "lrcred": {
+    "raw": 1,
+    "tier": null,
+    "wrong": true,
+    "ms": 198
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 191
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 223
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 233
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 340
+   }
+  },
+  {
+   "title": "Bunga Terakhir",
+   "artist": "Bunga Citra Lestari",
+   "lrcred": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 180
+   },
+   "lrclib": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 397
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 246
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 418
+   },
+   "plus": {
+    "tier": null,
+    "ms": 2030
+   }
+  },
+  {
+   "title": "Secukupnya",
+   "artist": "Hindia",
+   "lrclib": {
+    "tier": "word",
+    "title": "Secukupnya",
+    "artist": "Hindia",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 380
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Secukupnya",
+    "artist": "Hindia",
+    "labelled": "word",
+    "ai": false,
+    "ms": 223
+   },
+   "better": {
+    "tier": "word",
+    "ms": 259
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "Apple",
+    "ms": 620
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Secukupnya",
+    "artist": "Hindia",
+    "ms": 808
+   }
+  },
+  {
+   "title": "Peri Cintaku",
+   "artist": "Marcell",
+   "lrclib": {
+    "tier": "word",
+    "title": "Peri Cintaku",
+    "artist": "Marcell",
+    "candidates": 3,
+    "enhancedLrcTag": false,
+    "ms": 202
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 240
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 304
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Peri Cintaku",
+    "artist": "Marcell",
+    "labelled": "word",
+    "ai": false,
+    "ms": 377
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "Apple",
+    "ms": 531
+   }
+  },
+  {
+   "title": "Tanpa Batas Waktu",
+   "artist": "Ade Govinda",
+   "lrclib": {
+    "tier": "word",
+    "title": "Tanpa Batas Waktu",
+    "artist": "Ade Govinda",
+    "candidates": 11,
+    "enhancedLrcTag": false,
+    "ms": 198
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 243
+   },
+   "plus": {
+    "tier": "line",
+    "wrong": false,
+    "source": "Apple",
+    "ms": 325
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Tanpa Batas Waktu (feat. Fadly)",
+    "artist": "Ade Govinda",
+    "labelled": "word",
+    "ai": false,
+    "ms": 327
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Tanpa Batas Waktu",
+    "artist": "Ade Govinda",
+    "ms": 710
+   }
+  },
+  {
+   "title": "Komang",
+   "artist": "Raim Laode",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 178
+   },
+   "lrcred": {
+    "raw": 3,
+    "tier": null,
+    "wrong": true,
+    "ms": 198
+   },
+   "better": {
+    "tier": "word",
+    "ms": 201
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 200
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 334
+   }
+  },
+  {
+   "title": "Sampai Jadi Debu",
+   "artist": "Banda Neira",
+   "lrclib": {
+    "tier": "word",
+    "title": "Sampai Jadi Debu (Menampilkan Gardika Gigih)",
+    "artist": "Banda Neira",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 196
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 236
+   },
+   "lrcred": {
+    "tier": "line",
+    "title": "Sampai Jadi Debu (Menampilkan Gardika Gigih)",
+    "artist": "Banda Neira",
+    "labelled": "line",
+    "ai": false,
+    "ms": 349
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Sampai Jadi Debu",
+    "artist": "Banda Neira",
+    "ms": 733
+   },
+   "plus": {
+    "tier": "line",
+    "wrong": false,
+    "source": "Apple",
+    "ms": 1113
+   }
+  },
+  {
+   "title": "Dancing Queen",
+   "artist": "ABBA",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 33
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 374
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 230
+   },
+   "lrcred": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 267
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 382
+   }
+  },
+  {
+   "title": "Take On Me",
+   "artist": "a-ha",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 20
+   },
+   "better": {
+    "tier": "word",
+    "ms": 22
+   },
+   "lrcred": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 306
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 336
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 364
+   }
+  },
+  {
+   "title": "Sweet Child O' Mine",
+   "artist": "Guns N' Roses",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 188
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 380
+   },
+   "lrcred": {
+    "raw": 17,
+    "tier": null,
+    "wrong": true,
+    "ms": 237
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 239
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 415
+   }
+  },
+  {
+   "title": "Livin' on a Prayer",
+   "artist": "Bon Jovi",
+   "lrclib": {
+    "tier": "word",
+    "title": "Livin On A Prayer",
+    "artist": "Bon Jovi",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 364
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 238
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Livin' On A Prayer",
+    "artist": "Bon Jovi",
+    "labelled": "word",
+    "ai": false,
+    "ms": 340
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "Apple",
+    "ms": 349
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Livin'on a Prayer",
+    "artist": "Bon Jovi",
+    "ms": 773
+   }
+  },
+  {
+   "title": "Wonderwall",
+   "artist": "Oasis",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 21
+   },
+   "better": {
+    "tier": "word",
+    "ms": 22
+   },
+   "lrcred": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 247
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 349
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 430
+   }
+  },
+  {
+   "title": "Yang Patah Tumbuh Yang Hilang Berganti",
+   "artist": "Banda Neira",
+   "lrclib": {
+    "tier": "word",
+    "title": "Yang Patah Tumbuh, Yang Hilang Berganti",
+    "artist": "Banda Neira",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 361
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Yang Patah Tumbuh, Yang Hilang Berganti",
+    "artist": "Banda Neira",
+    "labelled": "word",
+    "ai": false,
+    "ms": 233
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 257
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 339
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "lrc.red",
+    "ms": 2346
+   }
+  },
+  {
+   "title": "Africa",
+   "artist": "Toto",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 19
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 217
+   },
+   "lrcred": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 226
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 224
+   },
+   "kugou": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 377
+   }
+  },
+  {
+   "title": "Stairway to Heaven",
+   "artist": "Led Zeppelin",
+   "better": {
+    "error": "HTTP 401",
+    "ms": 214
+   },
+   "lrcred": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 275
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 376
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 390
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 1523
+   }
+  },
+  {
+   "title": "Every Breath You Take",
+   "artist": "The Police",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "Deezer",
+    "ms": 176
+   },
+   "lrcred": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 181
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 234
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 312
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 531
+   }
+  },
+  {
+   "title": "Hey Jude",
+   "artist": "The Beatles",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 181
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 552
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 255
+   },
+   "lrcred": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 348
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 354
+   }
+  },
+  {
+   "title": "Don't Stop Believin'",
+   "artist": "Journey",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 176
+   },
+   "lrcred": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 193
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 201
+   },
+   "lrclib": {
+    "tier": "word",
+    "title": "Don’t Stop Believin’",
+    "artist": "Journey",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 382
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Don't Stop Believin'",
+    "artist": "Journey",
+    "ms": 961
+   }
+  },
+  {
+   "title": "Let It Be",
+   "artist": "The Beatles",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 173
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 198
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 200
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 354
+   },
+   "lrcred": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 356
+   }
+  },
+  {
+   "title": "Like a Rolling Stone",
+   "artist": "Bob Dylan",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 170
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 559
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 257
+   },
+   "lrcred": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 341
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 392
+   }
+  },
+  {
+   "title": "Thriller",
+   "artist": "Michael Jackson",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 172
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 378
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 274
+   },
+   "lrcred": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 326
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 386
+   }
+  },
+  {
+   "title": "Respect",
+   "artist": "Aretha Franklin",
+   "lrclib": {
+    "tier": "line",
+    "title": "Respect",
+    "artist": "Aretha Franklin",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 199
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 202
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Respect",
+    "artist": "Aretha Franklin",
+    "labelled": "word",
+    "ai": false,
+    "ms": 455
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Respect",
+    "artist": "Aretha Franklin",
+    "ms": 849
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "Apple",
+    "ms": 1281
+   }
+  },
+  {
+   "title": "Purple Rain",
+   "artist": "Prince",
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 166
+   },
+   "lrclib": {
+    "tier": "line",
+    "title": "Purple Rain - Purple Rain",
+    "artist": "Prince",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 191
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 260
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Purple Rain",
+    "artist": "Prince & The Revolution",
+    "labelled": "word",
+    "ai": false,
+    "ms": 368
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Purple Rain",
+    "artist": "Prince",
+    "ms": 767
+   }
+  },
+  {
+   "title": "Rintik Sedu",
+   "artist": "Ghea Indrawari",
+   "lrcred": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 169
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 189
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 310
+   },
+   "lrclib": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 410
+   },
+   "plus": {
+    "tier": null,
+    "ms": 5270
+   }
+  },
+  {
+   "title": "What's Going On",
+   "artist": "Marvin Gaye",
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 377
+   },
+   "lrcred": {
+    "raw": 2,
+    "tier": null,
+    "wrong": true,
+    "ms": 206
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 271
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 330
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "lrc.red",
+    "ms": 2315
+   }
+  },
+  {
+   "title": "Lemon",
+   "artist": "Kenshi Yonezu",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 60
+   },
+   "lrcred": {
+    "raw": 2,
+    "tier": null,
+    "wrong": true,
+    "ms": 198
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 248
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 325
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 380
+   }
+  },
+  {
+   "title": "Under Pressure",
+   "artist": "Queen & David Bowie",
+   "better": {
+    "error": "HTTP 401",
+    "ms": 194
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Under Pressure",
+    "artist": "Queen, David Bowie",
+    "labelled": "word",
+    "ai": false,
+    "ms": 215
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 344
+   },
+   "lrclib": {
+    "tier": "word",
+    "title": "Under Pressure",
+    "artist": "Queen & David Bowie",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 402
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 1632
+   }
+  },
+  {
+   "title": "Gurenge",
+   "artist": "LiSA",
+   "plus": {
+    "tier": "line",
+    "wrong": false,
+    "source": "Deezer",
+    "ms": 181
+   },
+   "lrcred": {
+    "raw": 1,
+    "tier": null,
+    "wrong": true,
+    "ms": 192
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 200
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 233
+   },
+   "kugou": {
+    "raw": 6,
+    "tier": null,
+    "wrong": true,
+    "ms": 334
+   }
+  },
+  {
+   "title": "Idol",
+   "artist": "YOASOBI",
+   "plus": {
+    "tier": "word",
+    "wrong": true,
+    "source": "Apple",
+    "ms": 20
+   },
+   "lrcred": {
+    "raw": 2,
+    "tier": null,
+    "wrong": true,
+    "ms": 189
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 252
+   },
+   "kugou": {
+    "raw": 10,
+    "tier": null,
+    "wrong": true,
+    "ms": 386
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 564
+   }
+  },
+  {
+   "title": "Mockingbird",
+   "artist": "Eminem",
+   "lrcred": {
+    "raw": 9,
+    "tier": null,
+    "wrong": true,
+    "ms": 185
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 185
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 186
+   },
+   "kugou": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 369
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 379
+   }
+  },
+  {
+   "title": "Shallow",
+   "artist": "Lady Gaga",
+   "lrcred": {
+    "raw": 7,
+    "tier": null,
+    "wrong": true,
+    "ms": 182
+   },
+   "lrclib": {
+    "raw": 20,
+    "tier": null,
+    "wrong": true,
+    "ms": 191
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "QQ Music",
+    "ms": 207
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 238
+   },
+   "kugou": {
+    "raw": 4,
+    "tier": null,
+    "wrong": true,
+    "ms": 361
+   }
+  },
+  {
+   "title": "Space Oddity",
+   "artist": "David Bowie",
+   "lrclib": {
+    "tier": "line",
+    "title": "Space Oddity",
+    "artist": "David Bowie",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 197
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 258
+   },
+   "lrcred": {
+    "tier": "word",
+    "title": "Space Oddity",
+    "artist": "David Bowie",
+    "labelled": "word",
+    "ai": false,
+    "ms": 376
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Space Oddity",
+    "artist": "David Bowie",
+    "ms": 695
+   },
+   "plus": {
+    "tier": "word",
+    "wrong": false,
+    "source": "Apple",
+    "ms": 2098
+   }
+  },
+  {
+   "title": "Poker Face",
+   "artist": "Lady Gaga",
+   "plus": {
+    "tier": "line",
+    "wrong": false,
+    "source": "Apple",
+    "ms": 190
+   },
+   "lrclib": {
+    "tier": "word",
+    "title": "Poker Face",
+    "artist": "Lady Gaga;Lady Gaga",
+    "candidates": 20,
+    "enhancedLrcTag": false,
+    "ms": 537
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 194
+   },
+   "lrcred": {
+    "tier": "line",
+    "title": "Poker Face",
+    "artist": "Lady Gaga",
+    "labelled": "line",
+    "ai": false,
+    "ms": 199
+   },
+   "kugou": {
+    "tier": "word",
+    "title": "Poker Face",
+    "artist": "Lady Gaga",
+    "ms": 726
+   }
+  },
+  {
+   "title": "Rolling Stone Suite Lovers",
+   "artist": "Nonexistent Artist Zq",
+   "lrcred": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 193
+   },
+   "better": {
+    "error": "HTTP 401",
+    "ms": 237
+   },
+   "kugou": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 341
+   },
+   "lrclib": {
+    "raw": 0,
+    "tier": null,
+    "wrong": false,
+    "ms": 404
+   },
+   "plus": {
+    "tier": null,
+    "ms": 5265
+   }
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+[
+ {
+  "viewport": "360x640",
+  "errors": [],
+  "vw": 360,
+  "vh": 640,
+  "scrollW": 360,
+  "head": {
+   "top": 0,
+   "bottom": 64,
+   "left": 0,
+   "right": 360
+  },
+  "art": null,
+  "foot": {
+   "top": 493,
+   "bottom": 640,
+   "left": 0,
+   "right": 360
+  },
+  "over": [],
+  "small": [],
+  "font": "-apple-system, BlinkMacSystemFont, \"SF P"
+ },
+ {
+  "viewport": "390x844",
+  "errors": [],
+  "vw": 390,
+  "vh": 844,
+  "scrollW": 390,
+  "head": {
+   "top": 0,
+   "bottom": 64,
+   "left": 0,
+   "right": 390
+  },
+  "art": null,
+  "foot": {
+   "top": 697,
+   "bottom": 844,
+   "left": 0,
+   "right": 390
+  },
+  "over": [],
+  "small": [],
+  "font": "-apple-system, BlinkMacSystemFont, \"SF P"
+ },
+ {
+  "viewport": "412x915",
+  "errors": [],
+  "vw": 412,
+  "vh": 915,
+  "scrollW": 412,
+  "head": {
+   "top": 0,
+   "bottom": 64,
+   "left": 0,
+   "right": 412
+  },
+  "art": null,
+  "foot": {
+   "top": 768,
+   "bottom": 915,
+   "left": 0,
+   "right": 412
+  },
+  "over": [],
+  "small": [],
+  "font": "-apple-system, BlinkMacSystemFont, \"SF P"
+ },
+ {
+  "viewport": "768x1024",
+  "errors": [],
+  "vw": 768,
+  "vh": 1024,
+  "scrollW": 768,
+  "head": {
+   "top": 0,
+   "bottom": 64,
+   "left": 0,
+   "right": 768
+  },
+  "art": {
+   "top": 253,
+   "bottom": 528,
+   "left": 24,
+   "right": 299
+  },
+  "foot": {
+   "top": 813,
+   "bottom": 1024,
+   "left": 0,
+   "right": 323
+  },
+  "over": [],
+  "small": [],
+  "font": "-apple-system, BlinkMacSystemFont, \"SF P"
+ },
+ {
+  "viewport": "1440x900",
+  "errors": [],
+  "vw": 1440,
+  "vh": 900,
+  "scrollW": 1440,
+  "head": {
+   "top": 0,
+   "bottom": 64,
+   "left": 0,
+   "right": 1440
+  },
+  "art": {
+   "top": 64,
+   "bottom": 593,
+   "left": 38,
+   "right": 567
+  },
+  "foot": {
+   "top": 689,
+   "bottom": 900,
+   "left": 0,
+   "right": 605
+  },
+  "over": [],
+  "small": [],
+  "font": "-apple-system, BlinkMacSystemFont, \"SF P"
+ },
+ {
+  "viewport": "844x390-landscape",
+  "errors": [],
+  "vw": 844,
+  "vh": 390,
+  "scrollW": 844,
+  "head": {
+   "top": 0,
+   "bottom": 52,
+   "left": 0,
+   "right": 844
+  },
+  "art": {
+   "top": 56,
+   "bottom": 199,
+   "left": 106,
+   "right": 249
+  },
+  "foot": {
+   "top": 271,
+   "bottom": 390,
+   "left": 0,
+   "right": 354
+  },
+  "over": [],
+  "small": [],
+  "font": "-apple-system, BlinkMacSystemFont, \"SF P"
+ }
+]

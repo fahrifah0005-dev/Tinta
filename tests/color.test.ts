@@ -1,9 +1,9 @@
 import fc from "fast-check";
 import { describe, expect, it } from "vitest";
-import { extractColors } from "../src/color/extract";
-import { chooseLyricColor } from "../src/color/lyricColor";
-import { contrastRatio, hueDelta, lchLuminance, wrapHue } from "../src/color/oklab";
-import { antiMud, buildPalette, mixSwatches } from "../src/color/palette";
+import { extractColors } from "../src/engine/color/extract";
+import { chooseLyricColor } from "../src/engine/color/lyricColor";
+import { contrastRatio, hueDelta, lchLuminance, wrapHue } from "../src/engine/color/oklab";
+import { antiMud, buildPalette, mixSwatches } from "../src/engine/color/palette";
 
 function solid(w: number, h: number, rgb: [number, number, number]): Uint8ClampedArray {
   const a = new Uint8ClampedArray(w * h * 4);

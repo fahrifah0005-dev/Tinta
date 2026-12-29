@@ -1,0 +1,19 @@
+HTTP/2 200 
+server: Apache
+access-control-allow-headers: X-Requested-With, Content-Type, Authorization, Origin, Accept, Accept-Encoding
+access-control-allow-methods: POST, GET, OPTIONS, DELETE, PUT
+access-control-allow-credentials: true
+access-control-expose-headers: Location
+access-control-max-age: 86400
+p3p: policyref="/w3c/p3p.xml" CP="IDC DSP COR CURa ADMa OUR IND PHY ONL COM STA"
+x-host: dzr-web-89
+x-content-type-options: nosniff
+content-type: application/json; charset=utf-8
+strict-transport-security: max-age=31536000; includeSubDomains
+date: Sat, 26 Dec 2026 21:28:15 GMT
+content-length: 4788
+set-cookie: dzr_uniq_id=dzr_uniq_id_fre1454ba1485568b108fa3e8249f314c88dfab4; expires=Thu, 24 Jun 2027 21:28:15 GMT; Max-Age=15552000; path=/; domain=.deezer.com; secure; SameSite=None
+x-org: FR
+set-cookie: _abck=95BE5AFC8282347BC7A09025497EFDA6~-1~YAAQhC0+F3tC5IaiAQAARhpBtBFNDk1S4mgP1+AfssVDoISgNNy21ohYMg7Qmo+HduyIVHVl/KC1ma7nsCDUq9CjeLQKY1h1j+b+KPHNbjD6lu/Z+ofem2f+MVFt8zxk/BjDU+KfiXXBWtffddv6AiNacJZo7lD+lrCWywN8OWEKmShiXxrqXOiQIVcOjPP+nZQnGOD7PEwR6A3qMhJcClNCji5xO2xKQrflKsoHRcP+yHkqRWqYIb26C25OMj+b6QMAEH0eF2yMk0XJXNkIVWyHyAwbZ+8msdqCZcPVoQJAES19g7RPgdFwfI6y9vfCW5cNJq78KhBSUaLLGB02utIQPhIX+w5Ojm9qfXquMIhEaRi4UtgP9JUWXvJ3c1zgd5HrrSTXJVBX0Xu8XeR9rOPcsJWUpg9vet9USQS0fJqmq+yEJwCFWEPAUmo1Fiz3F7Tyj50=~-1~-1~-1~-1~-1; Domain=.deezer.com; Path=/; Expires=Sun, 26 Dec 2027 21:28:15 GMT; Max-Age=31536000; Secure
+set-cookie: bm_sz=161754F1756958D999A35C3B0DA8B5F1~YAAQhC0+F3xC5IaiAQAARhpBtAKH+QUXAVrYzZa8zwQ7agZNhwj4FbEywbDwSWAvGg1Xh4LWEKRYgkkpwb/j54vjvAyJhs16zfhN3SryuXAPEJ9UET7gUp9yI71OmjcNKH42I+SgnGT9nc8oOyZzAvO42gxwLp6F0Zdienkox2dgffdcssqhbcCk/jP03RE1KyLpqHIzBTBlkoMgiFPAfRQW4XIlfdV5I1JXjhtaXNoLcRqqBao1iLDQtdK/0/gdYi748G+pHY0H0UHz6QQeqQzlVQ7YEkhrwi9Dvy3aouXa+LvOouI4ZiVOKSJeWVnENO5msVtc4LcqC2uoYlYXMx5WhIy2yoL+ODdVBj1FefyGX0+3Bzc=~3491122~4338757; Domain=.deezer.com; Path=/; Expires=Sun, 27 Dec 2026 01:28:14 GMT; Max-Age=14399
+

@@ -1,0 +1,604 @@
+{
+ "table": [
+  {
+   "cover": "demo",
+   "kind": "chromatic",
+   "theme": "dark",
+   "extracted": [
+    {
+     "L": 0.68,
+     "C": 0.169,
+     "h": 33,
+     "area": 0.167
+    },
+    {
+     "L": 0.25,
+     "C": 0.07,
+     "h": 266,
+     "area": 0.404
+    },
+    {
+     "L": 0.81,
+     "C": 0.123,
+     "h": 65,
+     "area": 0.053
+    },
+    {
+     "L": 0.75,
+     "C": 0.095,
+     "h": 179,
+     "area": 0.005
+    },
+    {
+     "L": 0.41,
+     "C": 0.067,
+     "h": 6,
+     "area": 0.008
+    }
+   ],
+   "palette": [
+    {
+     "role": "base",
+     "L": 0.24,
+     "C": 0.05,
+     "h": 33
+    },
+    {
+     "role": "flow",
+     "L": 0.68,
+     "C": 0.13,
+     "h": 33
+    },
+    {
+     "role": "flow",
+     "L": 0.38,
+     "C": 0.057,
+     "h": 266
+    },
+    {
+     "role": "accent",
+     "L": 0.74,
+     "C": 0.101,
+     "h": 65
+    },
+    {
+     "role": "opposite",
+     "L": 0.7,
+     "C": 0.118,
+     "h": 213
+    },
+    {
+     "role": "opposite",
+     "L": 0.38,
+     "C": 0.057,
+     "h": 86
+    }
+   ],
+   "lyricCandidate": "accent-tint",
+   "scrim": 0.66,
+   "appContrast": {
+    "active": 5.2,
+    "inactive": 3.42
+   },
+   "independent": {
+    "active": 4.41,
+    "inactive": 2.91,
+    "pixelY": [
+     0.043,
+     0.131
+    ]
+   },
+   "lockedUnlocked": "0.639"
+  },
+  {
+   "cover": "black",
+   "kind": "grayscale",
+   "theme": "dark",
+   "extracted": [
+    {
+     "L": 0.11,
+     "C": 0,
+     "h": 90,
+     "area": 1
+    }
+   ],
+   "palette": [
+    {
+     "role": "base",
+     "L": 0.24,
+     "C": 0.02,
+     "h": 255
+    },
+    {
+     "role": "flow",
+     "L": 0.5,
+     "C": 0.041,
+     "h": 255
+    },
+    {
+     "role": "flow",
+     "L": 0.6,
+     "C": 0.029,
+     "h": 277
+    },
+    {
+     "role": "accent",
+     "L": 0.42,
+     "C": 0.033,
+     "h": 237
+    },
+    {
+     "role": "opposite",
+     "L": 0.56,
+     "C": 0.032,
+     "h": 75
+    },
+    {
+     "role": "opposite",
+     "L": 0.64,
+     "C": 0.032,
+     "h": 53
+    }
+   ],
+   "lyricCandidate": "accent-tint",
+   "scrim": 0.5,
+   "appContrast": {
+    "active": 5.05,
+    "inactive": 3.37
+   },
+   "independent": {
+    "active": 5.75,
+    "inactive": 3.8,
+    "pixelY": [
+     0.051,
+     0.112
+    ]
+   },
+   "lockedUnlocked": "0.507"
+  },
+  {
+   "cover": "black-red-text",
+   "kind": "dark",
+   "theme": "dark",
+   "extracted": [
+    {
+     "L": 0.56,
+     "C": 0.211,
+     "h": 25,
+     "area": 0.012
+    },
+    {
+     "L": 0.12,
+     "C": 0,
+     "h": 18,
+     "area": 0.983
+    },
+    {
+     "L": 0.16,
+     "C": 0.03,
+     "h": 17,
+     "area": 0
+    },
+    {
+     "L": 0.21,
+     "C": 0.058,
+     "h": 20,
+     "area": 0
+    },
+    {
+     "L": 0.3,
+     "C": 0.099,
+     "h": 23,
+     "area": 0.001
+    }
+   ],
+   "palette": [
+    {
+     "role": "base",
+     "L": 0.17,
+     "C": 0.05,
+     "h": 25
+    },
+    {
+     "role": "flow",
+     "L": 0.56,
+     "C": 0.13,
+     "h": 25
+    },
+    {
+     "role": "flow",
+     "L": 0.38,
+     "C": 0.047,
+     "h": 20
+    },
+    {
+     "role": "accent",
+     "L": 0.38,
+     "C": 0.082,
+     "h": 23
+    },
+    {
+     "role": "opposite",
+     "L": 0.6,
+     "C": 0.103,
+     "h": 205
+    },
+    {
+     "role": "opposite",
+     "L": 0.38,
+     "C": 0.04,
+     "h": 211
+    }
+   ],
+   "lyricCandidate": "accent-tint",
+   "scrim": 0.18,
+   "appContrast": {
+    "active": 5.05,
+    "inactive": 3.36
+   },
+   "independent": {
+    "active": 5.47,
+    "inactive": 3.68,
+    "pixelY": [
+     0.062,
+     0.134
+    ]
+   },
+   "lockedUnlocked": "0.180"
+  },
+  {
+   "cover": "white",
+   "kind": "grayscale",
+   "theme": "light",
+   "extracted": [
+    {
+     "L": 0.99,
+     "C": 0,
+     "h": 90,
+     "area": 1
+    }
+   ],
+   "palette": [
+    {
+     "role": "base",
+     "L": 0.94,
+     "C": 0.01,
+     "h": 255
+    },
+    {
+     "role": "flow",
+     "L": 0.84,
+     "C": 0.041,
+     "h": 255
+    },
+    {
+     "role": "flow",
+     "L": 0.92,
+     "C": 0.029,
+     "h": 277
+    },
+    {
+     "role": "accent",
+     "L": 0.76,
+     "C": 0.033,
+     "h": 237
+    },
+    {
+     "role": "opposite",
+     "L": 0.83,
+     "C": 0.032,
+     "h": 75
+    },
+    {
+     "role": "opposite",
+     "L": 0.91,
+     "C": 0.032,
+     "h": 53
+    }
+   ],
+   "lyricCandidate": "accent-tint",
+   "scrim": 0.18,
+   "appContrast": {
+    "active": 6.03,
+    "inactive": 3.43
+   },
+   "independent": {
+    "active": 7.07,
+    "inactive": 4.36,
+    "pixelY": [
+     0.313,
+     0.39
+    ]
+   },
+   "lockedUnlocked": "0.042"
+  },
+  {
+   "cover": "pastel",
+   "kind": "grayscale",
+   "theme": "light",
+   "extracted": [
+    {
+     "L": 0.95,
+     "C": 0.038,
+     "h": 84,
+     "area": 0.244
+    },
+    {
+     "L": 0.92,
+     "C": 0.034,
+     "h": 10,
+     "area": 0.059
+    },
+    {
+     "L": 0.92,
+     "C": 0.015,
+     "h": 199,
+     "area": 0.079
+    }
+   ],
+   "palette": [
+    {
+     "role": "base",
+     "L": 0.94,
+     "C": 0.01,
+     "h": 79
+    },
+    {
+     "role": "flow",
+     "L": 0.84,
+     "C": 0.041,
+     "h": 79
+    },
+    {
+     "role": "flow",
+     "L": 0.92,
+     "C": 0.029,
+     "h": 101
+    },
+    {
+     "role": "accent",
+     "L": 0.76,
+     "C": 0.033,
+     "h": 61
+    },
+    {
+     "role": "opposite",
+     "L": 0.83,
+     "C": 0.032,
+     "h": 259
+    },
+    {
+     "role": "opposite",
+     "L": 0.91,
+     "C": 0.032,
+     "h": 237
+    }
+   ],
+   "lyricCandidate": "accent-tint",
+   "scrim": 0,
+   "appContrast": {
+    "active": 9.1,
+    "inactive": 5.05
+   },
+   "independent": {
+    "active": 9.16,
+    "inactive": 5.1,
+    "pixelY": [
+     0.479,
+     0.578
+    ]
+   },
+   "lockedUnlocked": "0.000"
+  },
+  {
+   "cover": "grayscale",
+   "kind": "grayscale",
+   "theme": "dark",
+   "extracted": [
+    {
+     "L": 0.6,
+     "C": 0,
+     "h": 90,
+     "area": 0.313
+    },
+    {
+     "L": 0.84,
+     "C": 0,
+     "h": 90,
+     "area": 0.141
+    },
+    {
+     "L": 0.38,
+     "C": 0,
+     "h": 90,
+     "area": 0.141
+    },
+    {
+     "L": 0.27,
+     "C": 0,
+     "h": 90,
+     "area": 0.125
+    },
+    {
+     "L": 0.77,
+     "C": 0,
+     "h": 90,
+     "area": 0.109
+    }
+   ],
+   "palette": [
+    {
+     "role": "base",
+     "L": 0.24,
+     "C": 0.02,
+     "h": 255
+    },
+    {
+     "role": "flow",
+     "L": 0.57,
+     "C": 0.041,
+     "h": 255
+    },
+    {
+     "role": "flow",
+     "L": 0.67,
+     "C": 0.029,
+     "h": 277
+    },
+    {
+     "role": "accent",
+     "L": 0.49,
+     "C": 0.033,
+     "h": 237
+    },
+    {
+     "role": "opposite",
+     "L": 0.62,
+     "C": 0.032,
+     "h": 75
+    },
+    {
+     "role": "opposite",
+     "L": 0.69,
+     "C": 0.032,
+     "h": 53
+    }
+   ],
+   "lyricCandidate": "accent-tint",
+   "scrim": 0.66,
+   "appContrast": {
+    "active": 5.54,
+    "inactive": 3.37
+   },
+   "independent": {
+    "active": 4.88,
+    "inactive": 3.25,
+    "pixelY": [
+     0.056,
+     0.137
+    ]
+   },
+   "lockedUnlocked": "0.663"
+  },
+  {
+   "cover": "colorful",
+   "kind": "chromatic",
+   "theme": "dark",
+   "extracted": [
+    {
+     "L": 0.61,
+     "C": 0.208,
+     "h": 22,
+     "area": 0.164
+    },
+    {
+     "L": 0.53,
+     "C": 0.17,
+     "h": 315,
+     "area": 0.172
+    },
+    {
+     "L": 0.84,
+     "C": 0.169,
+     "h": 92,
+     "area": 0.164
+    },
+    {
+     "L": 0.63,
+     "C": 0.101,
+     "h": 183,
+     "area": 0.164
+    },
+    {
+     "L": 0.56,
+     "C": 0.078,
+     "h": 238,
+     "area": 0.164
+    }
+   ],
+   "palette": [
+    {
+     "role": "base",
+     "L": 0.24,
+     "C": 0.05,
+     "h": 22
+    },
+    {
+     "role": "flow",
+     "L": 0.61,
+     "C": 0.13,
+     "h": 22
+    },
+    {
+     "role": "flow",
+     "L": 0.53,
+     "C": 0.13,
+     "h": 315
+    },
+    {
+     "role": "accent",
+     "L": 0.74,
+     "C": 0.13,
+     "h": 92
+    },
+    {
+     "role": "opposite",
+     "L": 0.64,
+     "C": 0.13,
+     "h": 202
+    },
+    {
+     "role": "opposite",
+     "L": 0.66,
+     "C": 0.119,
+     "h": 135
+    }
+   ],
+   "lyricCandidate": "accent-tint",
+   "scrim": 0.5,
+   "appContrast": {
+    "active": 5.05,
+    "inactive": 3.4
+   },
+   "independent": {
+    "active": 4.81,
+    "inactive": 3.23,
+    "pixelY": [
+     0.079,
+     0.146
+    ]
+   },
+   "lockedUnlocked": "0.500"
+  }
+ ],
+ "banding": {
+  "ditherOn": {
+   "meanRunLengthPx": 2.53,
+   "uniqueColors": 21399
+  },
+  "ditherOff": {
+   "meanRunLengthPx": 4.25,
+   "uniqueColors": 18977
+  }
+ },
+ "blurJump": [
+  0.0329,
+  0.0384,
+  0.0216,
+  0.012,
+  0.0086,
+  0.0101,
+  0.0091,
+  0.0143,
+  0.0112,
+  0.0063,
+  0.0115,
+  0.0125,
+  0.0116,
+  0.0121
+ ],
+ "leak": {
+  "heapBeforeMB": 41.4,
+  "heapAfter20CoverChangesMB": 41.5
+ }
+}

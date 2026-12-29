@@ -1,3 +1,4 @@
+import { log } from "@/server/log";
 import { radio } from "@/server/innertube";
 
 export async function GET(req: Request) {
@@ -6,7 +7,7 @@ export async function GET(req: Request) {
   try {
     return Response.json({ items: await radio(id) });
   } catch (e) {
-    console.warn("radio failed", e);
+    log.warn("radio failed", e);
     return Response.json({ items: [] });
   }
 }

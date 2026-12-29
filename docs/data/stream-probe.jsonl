@@ -1,0 +1,17 @@
+{"step":"visitorData","status":200,"got":true}
+{"videoId":"dQw4w9WgXcQ","client":"ANDROID_VR","playerHttp":200,"playability":"OK","audioFormats":"139u,140u,249u,251u","hasPot":false,"hasN":false,"ipbind":"34.105.78.35","mediaHttp":206,"mediaType":"audio/mp4","ms":178}
+{"videoId":"dQw4w9WgXcQ","client":"IOS","playerHttp":200,"playability":"OK","audioFormats":"139u,140u,249u,250u,251u","hasPot":false,"hasN":false,"ipbind":"34.105.78.35","mediaHttp":206,"mediaType":"audio/mp4","ms":275}
+{"videoId":"dQw4w9WgXcQ","client":"WEB_REMIX","playerHttp":200,"playability":"UNPLAYABLE","reason":"The page needs to be reloaded.","audioFormats":"","ms":81}
+{"videoId":"dQw4w9WgXcQ","client":"TVHTML5_EMBEDDED","playerHttp":403,"audioFormats":"","ms":22}
+{"videoId":"kJQP7kiw5Fk","client":"ANDROID_VR","playerHttp":200,"playability":"OK","audioFormats":"139u,140u,249u,251u","hasPot":false,"hasN":false,"ipbind":"34.105.78.35","mediaHttp":206,"mediaType":"audio/mp4","ms":174}
+{"videoId":"kJQP7kiw5Fk","client":"IOS","playerHttp":200,"playability":"OK","audioFormats":"139u,140u,249u,250u,251u","hasPot":false,"hasN":false,"ipbind":"34.105.78.35","mediaHttp":206,"mediaType":"audio/mp4","ms":127}
+{"videoId":"kJQP7kiw5Fk","client":"WEB_REMIX","playerHttp":200,"playability":"UNPLAYABLE","reason":"The page needs to be reloaded.","audioFormats":"","ms":75}
+{"videoId":"kJQP7kiw5Fk","client":"TVHTML5_EMBEDDED","playerHttp":403,"audioFormats":"","ms":18}
+{"videoId":"JGwWNGJdvx8","client":"ANDROID_VR","playerHttp":200,"playability":"OK","audioFormats":"139u,140u,249u,251u","hasPot":false,"hasN":false,"ipbind":"34.105.78.35","mediaHttp":206,"mediaType":"audio/mp4","ms":168}
+{"videoId":"JGwWNGJdvx8","client":"IOS","playerHttp":200,"playability":"OK","audioFormats":"139u,140u,249u,250u,251u","hasPot":false,"hasN":false,"ipbind":"34.105.78.35","mediaHttp":206,"mediaType":"audio/mp4","ms":143}
+{"videoId":"JGwWNGJdvx8","client":"WEB_REMIX","playerHttp":200,"playability":"UNPLAYABLE","reason":"The page needs to be reloaded.","audioFormats":"","ms":75}
+{"videoId":"JGwWNGJdvx8","client":"TVHTML5_EMBEDDED","playerHttp":403,"audioFormats":"","ms":13}
+{"videoId":"fJ9rUzIMcZQ","client":"ANDROID_VR","playerHttp":200,"playability":"OK","audioFormats":"139u,140u,249u,251u","hasPot":false,"hasN":false,"ipbind":"34.105.78.35","mediaHttp":206,"mediaType":"audio/mp4","ms":170}
+{"videoId":"fJ9rUzIMcZQ","client":"IOS","playerHttp":200,"playability":"OK","audioFormats":"139u,140u,249u,250u,251u","hasPot":false,"hasN":false,"ipbind":"34.105.78.35","mediaHttp":206,"mediaType":"audio/mp4","ms":127}
+{"videoId":"fJ9rUzIMcZQ","client":"WEB_REMIX","playerHttp":200,"playability":"UNPLAYABLE","reason":"The page needs to be reloaded.","audioFormats":"","ms":83}
+{"videoId":"fJ9rUzIMcZQ","client":"TVHTML5_EMBEDDED","playerHttp":403,"audioFormats":"","ms":17}

@@ -1,3 +1,4 @@
+import { log } from "@/server/log";
 import { browse } from "@/server/innertube";
 
 export async function GET(req: Request) {
@@ -6,7 +7,7 @@ export async function GET(req: Request) {
   try {
     return Response.json(await browse(id));
   } catch (e) {
-    console.warn("browse failed", e);
+    log.warn("browse failed", e);
     return Response.json({ error: "Halaman tidak bisa dimuat." }, { status: 502 });
   }
 }

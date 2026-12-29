@@ -112,7 +112,7 @@ export class Player {
     return Math.min(predicted, media + 0.3);
   }
 
-  playUrl(url: string, loudnessDb = 0): void {
+  playUrl(url: string, loudnessDb = 0, startAt = 0): void {
     this.generation++;
     this.stopEmbed();
     this.mode = "audio";
@@ -122,6 +122,7 @@ export class Player {
     // YouTube loudness normalisation: only ever turn loud masters down.
     this.gain = loudnessDb > 0 ? Math.pow(10, -loudnessDb / 20) : 1;
     this.audio.src = url;
+    if (startAt > 0) this.audio.addEventListener("loadedmetadata", () => (this.audio.currentTime = startAt), { once: true });
     this.audio.volume = this.volume * this.gain;
     void this.audio.play().catch(() => {
       this.buffering = false;

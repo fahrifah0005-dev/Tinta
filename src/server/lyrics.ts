@@ -17,7 +17,8 @@ const UA = `Tinta/2.0 (https://github.com/fahrifah0005-dev/Tinta${process.env.LY
 
 async function get(url: string, timeout = 8000): Promise<Response | null> {
   const res = await fetch(url, { headers: { "user-agent": UA, "lrclib-client": UA }, signal: AbortSignal.timeout(timeout), cache: "no-store" });
-  if (res.status === 404) return null;
+  // BetterLyrics answers 401 for songs it has not cached (x-auth-mode: cache): that is a miss, not an outage.
+  if (res.status === 404 || (res.status === 401 && new URL(url).host === "lyrics-api.boidu.dev")) return null;
   if (!res.ok) throw new Error(`${new URL(url).host} ${res.status}`);
   return res;
 }

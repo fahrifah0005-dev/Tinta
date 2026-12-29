@@ -1,5 +1,6 @@
 // Controller: the single owner of playback, queue, palette, lyrics and the render host.
 // React only renders its snapshots; per-frame UI work runs in ONE rAF loop through frame hooks.
+import { t } from "@/i18n/id";
 import type { AnalysisResult } from "@/engine/audio/analysis";
 import { extractFromImage } from "@/engine/color/coverColors";
 import type { ExtractedColor } from "@/engine/color/extract";
@@ -95,6 +96,8 @@ export const DEFAULT_UI: UiSettings = {
   volume: 0.85,
 };
 
+const streamMessage = (code?: string): string => t.stream.errors[code ?? ""] ?? t.stream.errors.DEFAULT;
+
 export const coverProxy = (url: string): string => (url.startsWith("https://") ? `/api/yt/image?u=${encodeURIComponent(url)}` : url);
 
 export async function api<T>(url: string, init?: RequestInit): Promise<T> {
@@ -133,6 +136,7 @@ export class Controller {
   private lastClock = 0;
   private raf = 0;
   private noticeTimer = 0;
+  private refreshed = false;
   private failures = 0;
   private radioPending = false;
   private cleanups: (() => void)[] = [];
@@ -227,8 +231,8 @@ export class Controller {
     this.renderer?.dispose();
     try {
       this.renderer = createRenderer(this.container, this.onHost, forceMain);
-    } catch (e) {
-      console.warn("worker renderer unavailable", e);
+    } catch {
+      // Worker/OffscreenCanvas unsupported: the same engine runs on the main thread instead.
       this.renderer = createRenderer(this.container, this.onHost, true);
     }
     const small = Math.min(innerWidth, innerHeight) < 700;
@@ -259,7 +263,7 @@ export class Controller {
         this.patch({ ready: true, warmupPct: 1 });
         break;
       case "failed":
-        console.warn("ink engine:", m.message);
+        // Worker engine failed: retry on the main thread, then fall back to the static palette gradient.
         if (this.renderer?.offthread) this.startRenderer(true);
         else this.patch({ webgl: false, ready: true });
         break;
@@ -481,7 +485,8 @@ export class Controller {
     void this.extendRadio();
 
     const url = `/api/yt/stream/${track.id}`;
-    let check: { ok: boolean; loudnessDb?: number | null } = { ok: false };
+    this.refreshed = false;
+    let check: { ok: boolean; loudnessDb?: number | null; code?: string } = { ok: false };
     try {
       check = await api(`${url}?check=1`, { signal: this.abort.signal });
     } catch {
@@ -492,6 +497,7 @@ export class Controller {
       this.player.playUrl(url, check.loudnessDb ?? 0);
       void this.analyseTrack(url, token, track.duration);
     } else {
+      this.notify(streamMessage(check.code));
       void this.player.playEmbed(track.id);
       window.setTimeout(() => {
         if (token === this.trackToken && this.player.mode === "embed" && !this.player.playing && this.player.time() < 0.5) {
@@ -519,12 +525,30 @@ export class Controller {
     const track = this.state.queue[this.state.index];
     if (!track) return;
     if (kind === "audio" && !track.localUrl) {
+      // The googlevideo URL may have expired: ask for a fresh one once and resume from the same second.
+      if (!this.refreshed) {
+        this.refreshed = true;
+        void this.resumeWithFreshStream(track.id, this.player.time(), this.trackToken);
+        return;
+      }
       void this.player.playEmbed(track.id);
       return;
     }
     this.notify(`"${track.title}" tidak bisa diputar.`);
     // Skip unplayable tracks, but never loop through the whole queue.
     if (++this.failures <= 3) this.next(false);
+  }
+
+  private async resumeWithFreshStream(id: string, at: number, token: number): Promise<void> {
+    const url = `/api/yt/stream/${id}`;
+    try {
+      const check = await api<{ ok: boolean; loudnessDb?: number | null }>(`${url}?check=1&refresh=1`);
+      if (token !== this.trackToken) return;
+      if (check.ok) return this.player.playUrl(url, check.loudnessDb ?? 0, at);
+    } catch {
+      /* fall through to the embed */
+    }
+    if (token === this.trackToken) void this.player.playEmbed(id);
   }
 
   private async extendRadio(): Promise<void> {

@@ -4,60 +4,20 @@ import { Controller } from "@/client/controller";
 import type { AppState } from "@/client/controller";
 import { lchToCss } from "@/engine/color/oklab";
 import { Explore } from "./Explore";
+import { t } from "@/i18n/id";
 import { FullscreenIcon, QueueIcon, SearchIcon, SlidersIcon } from "./icons";
-import { Lyrics } from "./Lyrics";
+import { LyricsPane, LyricsSheet } from "./LyricsPane";
 import { QueuePanel, SettingsPanel } from "./Panels";
-import { NowPlaying, Transport } from "./Player";
+import { Cover, TrackInfo, Transport } from "./Player";
+import { Segmented } from "./ui/Segmented";
 
 const IDLE_MS = 4200;
-type Overlay = "none" | "explore" | "settings" | "queue";
+type Overlay = "none" | "explore" | "settings" | "queue" | "lyrics";
+type View = "cover" | "lyrics";
 
 function toggleFullscreen(): void {
   if (document.fullscreenElement) void document.exitFullscreen();
   else void document.documentElement.requestFullscreen?.();
-}
-
-function LyricsColumn({ controller, state }: { controller: Controller; state: AppState }) {
-  const candidate = state.lyrics[state.lyricsIndex];
-  const track = state.queue[state.index];
-  return (
-    <section className="right" aria-label="Lirik">
-      {candidate ? (
-        <Lyrics key={`${track?.id}-${candidate.provider}-${state.lyricsIndex}-${candidate.doc.lines.length}`} controller={controller} doc={candidate.doc} />
-      ) : (
-        <p className="nolyrics">
-          {!track ? "Lirik akan muncul di sini." : state.lyricsLoading ? "Mencari lirik word-by-word…" : "Lirik belum ditemukan. Kamu bisa menjatuhkan file .lrc atau .ttml ke jendela ini."}
-        </p>
-      )}
-      {track && !state.lyricsLoading && (
-        <div className="lyric-tools chrome">
-          {candidate && (
-            <>
-              <select aria-label="Sumber lirik" value={state.lyricsIndex} onChange={(e) => controller.chooseLyrics(Number(e.target.value))}>
-                {state.lyrics.map((c, i) => (
-                  <option key={i} value={i}>
-                    {c.provider} · {c.doc.sync === "word" ? "per kata" : c.doc.sync === "line-estimated" ? "per baris (kata diestimasi)" : "teks"}
-                    {c.note ? ` · ${c.note}` : ""}
-                  </option>
-                ))}
-              </select>
-              <button onClick={() => controller.nudgeLyrics(0.1)} title="Lirik lebih cepat 0,1 dtk">
-                +0.1
-              </button>
-              <button onClick={() => controller.nudgeLyrics(0)} title="Reset offset">
-                {state.lyricsOffset > 0 ? "+" : ""}
-                {state.lyricsOffset.toFixed(1)}s
-              </button>
-              <button onClick={() => controller.nudgeLyrics(-0.1)} title="Lirik lebih lambat 0,1 dtk">
-                −0.1
-              </button>
-            </>
-          )}
-          {!track.localUrl && <button onClick={() => controller.reloadLyrics()}>Cari ulang</button>}
-        </div>
-      )}
-    </section>
-  );
 }
 
 export default function App() {
@@ -67,7 +27,7 @@ export default function App() {
   const [overlay, setOverlay] = useState<Overlay>("none");
   const [idle, setIdle] = useState(false);
   const [dragging, setDragging] = useState(false);
-  const [mobileLyrics, setMobileLyrics] = useState(false);
+  const [view, setView] = useState<View>("cover");
 
   useEffect(() => (ink.current ? controller.boot(ink.current) : undefined), [controller]);
 
@@ -147,40 +107,64 @@ export default function App() {
   const toggle = (o: Overlay) => setOverlay((cur) => (cur === o ? "none" : o));
 
   return (
-    <div className={`app${hide ? " idle" : ""}${mobileLyrics ? " show-lyrics" : ""}${overlay === "explore" ? " exploring" : ""}`}>
-      <div ref={ink} className="ink" />
-      {fallback && <div className="fallback" style={{ background: fallback }} />}
+    <div className={`app${hide ? " idle" : ""}${overlay === "explore" ? " exploring" : ""}`}>
+      <div ref={ink} className="ink" aria-hidden="true" />
+      {fallback && <div className="fallback" style={{ background: fallback }} aria-hidden="true" />}
       <div className="scrim" aria-hidden="true" />
 
-      <main className={`stage reveal${state.started ? " on" : ""}`}>
-        <section className="left">
-          <NowPlaying controller={controller} state={state} />
-          <Transport controller={controller} state={state} />
-        </section>
-        <LyricsColumn controller={controller} state={state} />
-      </main>
+      <div id="app-shell" className={`shell reveal${state.started ? " on" : ""}`} data-view={view}>
+        <header className="head chrome">
+          <div className="head-view">
+            <Segmented<View>
+              label={t.nav.view}
+              value={view}
+              onChange={setView}
+              segments={[
+                { value: "cover", label: t.nav.cover, panelId: "pane-cover" },
+                { value: "lyrics", label: t.nav.lyrics, panelId: "pane-lyrics" },
+              ]}
+            />
+            <span className="wordmark">{t.app.name}</span>
+          </div>
+          <div className="head-actions">
+            <button className="icon-btn" onClick={() => toggle("explore")} aria-label={`${t.nav.search} (/)`} title={`${t.nav.search} (/)`}>
+              <SearchIcon />
+            </button>
+            <button className="icon-btn" onClick={() => toggle("queue")} aria-label={t.nav.queue} aria-haspopup="dialog">
+              <QueueIcon />
+            </button>
+            <button className="icon-btn" onClick={() => toggle("settings")} aria-label={t.nav.settings} aria-haspopup="dialog">
+              <SlidersIcon />
+            </button>
+            <button className="icon-btn wide-only" onClick={toggleFullscreen} aria-label={`${t.nav.fullscreen} (F)`} title={`${t.nav.fullscreen} (F)`}>
+              <FullscreenIcon />
+            </button>
+          </div>
+        </header>
 
-      <div className={`topbar chrome reveal${state.started ? " on" : ""}`}>
-        <button className="pill mobile-only" onClick={() => setMobileLyrics((v) => !v)}>
-          {mobileLyrics ? "Sampul" : "Lirik"}
-        </button>
-        <button className="icon-btn" onClick={() => toggle("explore")} aria-label="Cari dan jelajahi (/)" title="Cari (/)">
-          <SearchIcon />
-        </button>
-        <button className="icon-btn" onClick={() => toggle("queue")} aria-label="Antrean" aria-pressed={overlay === "queue"}>
-          <QueueIcon />
-        </button>
-        <button className="icon-btn" onClick={() => toggle("settings")} aria-label="Pengaturan" aria-pressed={overlay === "settings"}>
-          <SlidersIcon />
-        </button>
-        <button className="icon-btn desktop-only" onClick={toggleFullscreen} aria-label="Layar penuh (F)" title="Layar penuh (F)">
-          <FullscreenIcon />
-        </button>
+        <section id="pane-cover" className="pane-cover" aria-label={t.nav.cover} role="tabpanel">
+          <Cover controller={controller} state={state} />
+          <TrackInfo controller={controller} state={state} />
+        </section>
+
+        <section id="pane-lyrics" className="pane-lyrics" aria-label={t.nav.lyrics} role="tabpanel">
+          <TrackInfo controller={controller} state={state} compact />
+          <LyricsPane controller={controller} state={state} onOpenSettings={() => setOverlay("lyrics")} />
+        </section>
+
+        <footer className="foot chrome">
+          <Transport controller={controller} state={state} />
+        </footer>
       </div>
+
+      <p className="sr-only" aria-live="polite">
+        {state.queue[state.index] ? t.a11y.nowPlaying(state.queue[state.index].title, state.queue[state.index].artist) : ""}
+      </p>
 
       {overlay === "explore" && <Explore controller={controller} state={state} onClose={() => setOverlay("none")} />}
       {overlay === "settings" && <SettingsPanel controller={controller} state={state} onClose={() => setOverlay("none")} />}
       {overlay === "queue" && <QueuePanel controller={controller} state={state} onClose={() => setOverlay("none")} />}
+      {overlay === "lyrics" && <LyricsSheet controller={controller} state={state} onClose={() => setOverlay("none")} />}
 
       {state.settings.showStats && state.stats && (
         <pre className="stats">
@@ -198,8 +182,8 @@ level    ${state.stats.level} (${state.stats.dye})`}
       {dragging && <div className="drop-hint">Jatuhkan lagu, sampul, atau file lirik</div>}
 
       <div className={`start${state.started ? " gone" : ""}`} inert={state.started}>
-        <h1>Tinta</h1>
-        <p>Musik dari YouTube Music, lirik yang menyala kata demi kata, dan cat cair yang meminum warna sampulnya.</p>
+        <h1>{t.app.name}</h1>
+        <p>{t.start.tagline}</p>
         <button
           className="go"
           disabled={!state.ready}
@@ -208,9 +192,9 @@ level    ${state.stats.level} (${state.stats.dye})`}
             setOverlay("explore");
           }}
         >
-          {state.ready ? "Mulai" : `Menyiapkan air ${Math.round(state.warmupPct * 100)}%`}
+          {state.ready ? t.start.go : t.start.warming(Math.round(state.warmupPct * 100))}
         </button>
-        <small>Atau jatuhkan file MP3, FLAC, WAV, M4A, OGG ke jendela ini.</small>
+        <small>{t.start.drop}</small>
       </div>
     </div>
   );

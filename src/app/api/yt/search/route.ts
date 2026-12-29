@@ -1,3 +1,4 @@
+import { log } from "@/server/log";
 import { search, SEARCH_FILTERS } from "@/server/innertube";
 import type { SearchFilter } from "@/server/innertube";
 
@@ -10,7 +11,7 @@ export async function GET(req: Request) {
   try {
     return Response.json({ shelves: await search(q, filter) });
   } catch (e) {
-    console.warn("search failed", e);
+    log.warn("search failed", e);
     return Response.json({ error: "Pencarian InnerTube gagal. Coba lagi." }, { status: 502 });
   }
 }

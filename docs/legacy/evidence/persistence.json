@@ -1,0 +1,419 @@
+{
+ "out": {
+  "seconds": 60,
+  "samples": 55,
+  "coverage": {
+   "first10": 0.99,
+   "last10": 0.98,
+   "min": 0.966
+  },
+  "edge": {
+   "first10": 0.4286,
+   "last10": 0.4883,
+   "min": 0.3343
+  },
+  "hueEntropyBits": {
+   "first10": 2.808,
+   "last10": 2.713,
+   "min": 2.609
+  },
+  "frameDiff": {
+   "mean": 0.0681,
+   "max": 0.0745,
+   "note": "mean abs OKLab diff between samples ~1s apart"
+  },
+  "phash": {
+   "minHammingFarApart10s": 19,
+   "minHammingConsecutive": 12,
+   "of": 64
+  },
+  "concentrationSums": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "frames": {
+   "frames": 480,
+   "meanMs": 128.57117984692255,
+   "p50": 133.1999969482422,
+   "p95": 200,
+   "p99": 250,
+   "maxMs": 266.70001220703125,
+   "jankPct": 6.458333333333334,
+   "jankScore": 10.842717932724241
+  },
+  "longTasks": {
+   "count": 0,
+   "longest": 0,
+   "loaf": 51,
+   "cls": 0
+  },
+  "info": {
+   "level": 4,
+   "dye": [
+    302,
+    170
+   ],
+   "gpuMs": 25.692954,
+   "gpuTimer": true,
+   "drops": 48,
+   "qualityLevels": 5,
+   "lyricCandidate": {
+    "name": "accent-tint",
+    "active": {
+     "L": 0.94,
+     "C": 0.07,
+     "h": 66.80476813605372
+    },
+    "inactive": {
+     "L": 0.797875,
+     "C": 0.0658984375,
+     "h": 66.80476813605372
+    },
+    "scrim": 0.66,
+    "contrastActive": 5.418364315875363,
+    "contrastInactive": 3.41553848559036
+   }
+  },
+  "heapMB": {
+   "min": 40.4,
+   "max": 43.7,
+   "drops_gt_1MB": 9
+  },
+  "consoleIssues": 0
+ },
+ "rows": [
+  {
+   "t": 0.1,
+   "coverage": 0.994,
+   "edge": 0.3426,
+   "hueEntropy": 2.771
+  },
+  {
+   "t": 1.3,
+   "coverage": 0.998,
+   "edge": 0.3343,
+   "hueEntropy": 2.842
+  },
+  {
+   "t": 2.4,
+   "coverage": 0.998,
+   "edge": 0.3583,
+   "hueEntropy": 2.832
+  },
+  {
+   "t": 3.5,
+   "coverage": 0.998,
+   "edge": 0.4122,
+   "hueEntropy": 2.807
+  },
+  {
+   "t": 4.6,
+   "coverage": 0.996,
+   "edge": 0.4701,
+   "hueEntropy": 2.791
+  },
+  {
+   "t": 5.6,
+   "coverage": 0.979,
+   "edge": 0.4703,
+   "hueEntropy": 2.831
+  },
+  {
+   "t": 6.8,
+   "coverage": 0.972,
+   "edge": 0.4766,
+   "hueEntropy": 2.806
+  },
+  {
+   "t": 7.8,
+   "coverage": 0.984,
+   "edge": 0.4634,
+   "hueEntropy": 2.77
+  },
+  {
+   "t": 8.9,
+   "coverage": 0.99,
+   "edge": 0.4728,
+   "hueEntropy": 2.79
+  },
+  {
+   "t": 9.9,
+   "coverage": 0.988,
+   "edge": 0.485,
+   "hueEntropy": 2.842
+  },
+  {
+   "t": 11.1,
+   "coverage": 0.995,
+   "edge": 0.4886,
+   "hueEntropy": 2.825
+  },
+  {
+   "t": 12.2,
+   "coverage": 0.995,
+   "edge": 0.449,
+   "hueEntropy": 2.757
+  },
+  {
+   "t": 13.2,
+   "coverage": 0.993,
+   "edge": 0.4532,
+   "hueEntropy": 2.769
+  },
+  {
+   "t": 14.3,
+   "coverage": 0.984,
+   "edge": 0.4702,
+   "hueEntropy": 2.8
+  },
+  {
+   "t": 15.3,
+   "coverage": 0.987,
+   "edge": 0.4432,
+   "hueEntropy": 2.806
+  },
+  {
+   "t": 16.4,
+   "coverage": 0.995,
+   "edge": 0.408,
+   "hueEntropy": 2.775
+  },
+  {
+   "t": 17.5,
+   "coverage": 0.995,
+   "edge": 0.4214,
+   "hueEntropy": 2.769
+  },
+  {
+   "t": 18.6,
+   "coverage": 0.998,
+   "edge": 0.4452,
+   "hueEntropy": 2.773
+  },
+  {
+   "t": 19.7,
+   "coverage": 0.996,
+   "edge": 0.4613,
+   "hueEntropy": 2.776
+  },
+  {
+   "t": 20.9,
+   "coverage": 0.993,
+   "edge": 0.4997,
+   "hueEntropy": 2.832
+  },
+  {
+   "t": 22.1,
+   "coverage": 0.978,
+   "edge": 0.4879,
+   "hueEntropy": 2.803
+  },
+  {
+   "t": 23.3,
+   "coverage": 0.972,
+   "edge": 0.499,
+   "hueEntropy": 2.805
+  },
+  {
+   "t": 24.4,
+   "coverage": 0.987,
+   "edge": 0.4838,
+   "hueEntropy": 2.808
+  },
+  {
+   "t": 25.5,
+   "coverage": 0.988,
+   "edge": 0.4672,
+   "hueEntropy": 2.782
+  },
+  {
+   "t": 26.6,
+   "coverage": 0.988,
+   "edge": 0.4724,
+   "hueEntropy": 2.784
+  },
+  {
+   "t": 27.7,
+   "coverage": 0.97,
+   "edge": 0.5005,
+   "hueEntropy": 2.816
+  },
+  {
+   "t": 28.7,
+   "coverage": 0.986,
+   "edge": 0.5119,
+   "hueEntropy": 2.791
+  },
+  {
+   "t": 29.8,
+   "coverage": 0.98,
+   "edge": 0.5191,
+   "hueEntropy": 2.753
+  },
+  {
+   "t": 30.9,
+   "coverage": 0.983,
+   "edge": 0.4504,
+   "hueEntropy": 2.798
+  },
+  {
+   "t": 31.9,
+   "coverage": 0.984,
+   "edge": 0.4296,
+   "hueEntropy": 2.756
+  },
+  {
+   "t": 33.1,
+   "coverage": 0.982,
+   "edge": 0.4311,
+   "hueEntropy": 2.722
+  },
+  {
+   "t": 34.2,
+   "coverage": 0.999,
+   "edge": 0.4445,
+   "hueEntropy": 2.733
+  },
+  {
+   "t": 35.3,
+   "coverage": 0.993,
+   "edge": 0.4544,
+   "hueEntropy": 2.788
+  },
+  {
+   "t": 36.4,
+   "coverage": 0.987,
+   "edge": 0.4386,
+   "hueEntropy": 2.848
+  },
+  {
+   "t": 37.5,
+   "coverage": 0.99,
+   "edge": 0.4408,
+   "hueEntropy": 2.796
+  },
+  {
+   "t": 38.6,
+   "coverage": 0.995,
+   "edge": 0.439,
+   "hueEntropy": 2.796
+  },
+  {
+   "t": 39.7,
+   "coverage": 0.998,
+   "edge": 0.4305,
+   "hueEntropy": 2.77
+  },
+  {
+   "t": 40.8,
+   "coverage": 0.997,
+   "edge": 0.441,
+   "hueEntropy": 2.782
+  },
+  {
+   "t": 41.9,
+   "coverage": 0.988,
+   "edge": 0.4686,
+   "hueEntropy": 2.857
+  },
+  {
+   "t": 43,
+   "coverage": 0.983,
+   "edge": 0.5153,
+   "hueEntropy": 2.824
+  },
+  {
+   "t": 44.2,
+   "coverage": 0.991,
+   "edge": 0.4553,
+   "hueEntropy": 2.804
+  },
+  {
+   "t": 45.2,
+   "coverage": 0.993,
+   "edge": 0.4887,
+   "hueEntropy": 2.761
+  },
+  {
+   "t": 46.3,
+   "coverage": 0.988,
+   "edge": 0.4723,
+   "hueEntropy": 2.785
+  },
+  {
+   "t": 47.4,
+   "coverage": 0.981,
+   "edge": 0.4804,
+   "hueEntropy": 2.727
+  },
+  {
+   "t": 48.5,
+   "coverage": 0.978,
+   "edge": 0.4581,
+   "hueEntropy": 2.739
+  },
+  {
+   "t": 49.6,
+   "coverage": 0.985,
+   "edge": 0.4755,
+   "hueEntropy": 2.727
+  },
+  {
+   "t": 50.7,
+   "coverage": 0.991,
+   "edge": 0.474,
+   "hueEntropy": 2.773
+  },
+  {
+   "t": 51.8,
+   "coverage": 0.993,
+   "edge": 0.4952,
+   "hueEntropy": 2.851
+  },
+  {
+   "t": 52.9,
+   "coverage": 0.986,
+   "edge": 0.5041,
+   "hueEntropy": 2.758
+  },
+  {
+   "t": 54,
+   "coverage": 0.98,
+   "edge": 0.5236,
+   "hueEntropy": 2.731
+  },
+  {
+   "t": 55.2,
+   "coverage": 0.966,
+   "edge": 0.5135,
+   "hueEntropy": 2.688
+  },
+  {
+   "t": 56.3,
+   "coverage": 0.973,
+   "edge": 0.494,
+   "hueEntropy": 2.651
+  },
+  {
+   "t": 57.5,
+   "coverage": 0.979,
+   "edge": 0.4552,
+   "hueEntropy": 2.723
+  },
+  {
+   "t": 58.5,
+   "coverage": 0.98,
+   "edge": 0.4704,
+   "hueEntropy": 2.62
+  },
+  {
+   "t": 59.7,
+   "coverage": 0.972,
+   "edge": 0.4779,
+   "hueEntropy": 2.609
+  }
+ ]
+}
