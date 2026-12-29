@@ -1,0 +1,11 @@
+HTTP/2 503 
+server: openresty
+date: Sat, 26 Dec 2026 21:28:14 GMT
+content-type: application/json
+retry-after: 1
+x-ratelimit-zone: global
+x-ratelimit-who: global
+x-mb-rate-limiter: lua
+access-control-allow-origin: *
+x-mb-gateway: rex
+

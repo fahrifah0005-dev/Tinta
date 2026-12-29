@@ -1,0 +1,15 @@
+{
+  "name": "Tinta",
+  "short_name": "Tinta",
+  "description": "Pemutar musik dengan lirik kata demi kata dan latar cat cair.",
+  "lang": "id",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

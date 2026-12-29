@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { analyse, downmix } from "../src/audio/analysis";
-import { renderDemoTrack } from "../src/audio/synth";
+import { analyse, downmix } from "../src/engine/audio/analysis";
+import { renderDemoTrack } from "./helpers/synth";
 
 const TOLERANCE = 0.03;
 

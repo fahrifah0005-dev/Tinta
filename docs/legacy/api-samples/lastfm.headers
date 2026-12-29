@@ -1,0 +1,11 @@
+HTTP/2 403 
+server: openresty
+date: Sat, 26 Dec 2026 21:28:18 GMT
+content-type: application/json
+content-length: 85
+access-control-allow-methods: POST, GET, OPTIONS
+access-control-allow-origin: *
+access-control-max-age: 86400
+via: 1.1 google
+alt-svc: h3=":443"; ma=2592000
+
